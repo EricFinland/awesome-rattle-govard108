@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - README.md
+      - llms.txt
   schedule:
     # Every Monday at 06:00 UTC
     - cron: "0 6 * * 1"
@@ -30,7 +31,7 @@ jobs:
             --exclude '^https://(x|twitter)\.com/'
             --max-retries 3
             --timeout 30
-            README.md contributing.md
+            README.md contributing.md llms.txt
           fail: ${{ github.event_name == 'pull_request' }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

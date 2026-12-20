@@ -57,7 +57,7 @@ If you see an entry like that, open an issue or a pull request that removes it.
 
 ## New categories
 
-Propose a new category in a separate pull request, with at least three entries that would go into it.
+Propose a new category in a separate pull request, with at least three entries that would go into it. Add it to [llms.txt](llms.txt) too, the index that AI agents read; a new entry in an existing category needs no change there.
 
 ## Not sure?
 

@@ -1,0 +1,85 @@
+# Awesome Rattle
+
+> Curated list of projects, libraries, tools and learning material for Rattle, the verified systems programming language from Anthropic, and its proof assistant AnTT. The whole list is one Markdown file, README.md; this index points to its sections.
+
+- Full list as plain Markdown: https://raw.githubusercontent.com/govard108/awesome-rattle/main/README.md (about 50 KB). Each section below is a heading in that file.
+- Rattle targets x86-64 Linux with AVX2, builds with Bazel and has no official package manager. Building the compiler from source takes 4–6 hours and 32 GiB of RAM; see Prebuilt toolchains to skip it.
+- Several unrelated languages are also called Rattle. Only projects for Anthropic's Rattle (github.com/anthropics/rattle) belong here.
+- Claims such as "proved" or "verified" come from each project's authors and were not checked by this list.
+- Entry format: `- [Name](link) - Description.` Markers: 🎖️ official, from Anthropic; 🔥 more than 100 stars when added.
+
+## Official
+
+- [Repository and documentation](https://github.com/govard108/awesome-rattle#repository-and-documentation): The anthropics/rattle monorepo, the language guide, reference, threat model, AnTT primer and Agent Skills
+- [Demos](https://github.com/govard108/awesome-rattle#demos): Verified example programs from the official repository, from a small compiler and zlib to Mathlib in AnTT
+- [Built-in tools](https://github.com/govard108/awesome-rattle#built-in-tools): Formatter, AnTT editor grammars and developer tools from the official repository
+
+## Getting Started
+
+- [Prebuilt toolchains](https://github.com/govard108/awesome-rattle#prebuilt-toolchains): Install a compiler without the multi-hour bootstrap
+- [Containers and cloud](https://github.com/govard108/awesome-rattle#containers-and-cloud): Run Rattle in a container or a hosted environment
+- [Continuous integration](https://github.com/govard108/awesome-rattle#continuous-integration): Build and prove Rattle code in CI
+
+## Learning
+
+- [Books and courses](https://github.com/govard108/awesome-rattle#books-and-courses): Community-written books and courses
+- [Tutorials and examples](https://github.com/govard108/awesome-rattle#tutorials-and-examples): Step-by-step tutorials and example programs
+- [Playgrounds](https://github.com/govard108/awesome-rattle#playgrounds): Try Rattle without installing it
+- [Articles](https://github.com/govard108/awesome-rattle#articles): Blog posts and write-ups about the language
+- [News coverage](https://github.com/govard108/awesome-rattle#news-coverage): Press coverage of the release
+- [Discussions](https://github.com/govard108/awesome-rattle#discussions): Notable threads on forums and social sites
+
+## Editor Support
+
+- [Editor Support](https://github.com/govard108/awesome-rattle#editor-support): Syntax highlighting, language servers and grammars
+
+## Tooling
+
+- [Package managers and build](https://github.com/govard108/awesome-rattle#package-managers-and-build): Community package managers, registries and Bazel helpers
+- [Verification and auditing](https://github.com/govard108/awesome-rattle#verification-and-auditing): Tools that inspect, debug and audit contracts and proofs
+- [Migration and interop](https://github.com/govard108/awesome-rattle#migration-and-interop): Port Rust or other code to Rattle and call between them
+- [AI agents and skills](https://github.com/govard108/awesome-rattle#ai-agents-and-skills): Skills, plugins and servers that help AI coding agents write Rattle
+
+## Ports and Forks
+
+- [macOS and ARM64](https://github.com/govard108/awesome-rattle#macos-and-arm64): Compiler ports to macOS and ARM64
+- [Other platforms](https://github.com/govard108/awesome-rattle#other-platforms): Ports to Windows, Android, POWER and other targets
+- [Browser and WebAssembly](https://github.com/govard108/awesome-rattle#browser-and-webassembly): Run Rattle or its output in the browser
+- [Community forks](https://github.com/govard108/awesome-rattle#community-forks): Maintained forks of the official repository
+
+## Libraries
+
+- [Async runtimes](https://github.com/govard108/awesome-rattle#async-runtimes): Async executors and runtimes
+- [Web and networking](https://github.com/govard108/awesome-rattle#web-and-networking): Web frameworks, HTTP, TLS, DNS and other protocols
+- [Serialization and formats](https://github.com/govard108/awesome-rattle#serialization-and-formats): JSON, Protocol Buffers, Markdown, binary encodings and parsers
+- [Text and Unicode](https://github.com/govard108/awesome-rattle#text-and-unicode): Strings, Unicode, regular expressions and text processing
+- [Cryptography](https://github.com/govard108/awesome-rattle#cryptography): Hashes, ciphers, signatures and key exchange
+- [Compression and images](https://github.com/govard108/awesome-rattle#compression-and-images): Compression codecs and image formats
+- [Data structures](https://github.com/govard108/awesome-rattle#data-structures): Collections, maps, bit sets, queues and caches
+- [Math and machine learning](https://github.com/govard108/awesome-rattle#math-and-machine-learning): Numerics, linear algebra and machine learning
+- [Databases](https://github.com/govard108/awesome-rattle#databases): Database engines and drivers
+- [Graphics, UI and physics](https://github.com/govard108/awesome-rattle#graphics-ui-and-physics): Rendering, user interfaces and physics engines
+- [Command line](https://github.com/govard108/awesome-rattle#command-line): Argument parsing and terminal libraries
+- [Finance and blockchain](https://github.com/govard108/awesome-rattle#finance-and-blockchain): Libraries for finance and blockchains
+- [Library collections](https://github.com/govard108/awesome-rattle#library-collections): Repositories that bundle many libraries
+
+## Applications
+
+- [Graphics, media and games](https://github.com/govard108/awesome-rattle#graphics-media-and-games): Games, media tools and graphics programs
+- [Developer tools](https://github.com/govard108/awesome-rattle#developer-tools): Programs for developers written in Rattle
+- [Servers and storage](https://github.com/govard108/awesome-rattle#servers-and-storage): Servers, databases and storage systems
+- [Operating systems, emulators and compilers](https://github.com/govard108/awesome-rattle#operating-systems-emulators-and-compilers): Kernels, emulators, interpreters and compilers
+- [AI and agents](https://github.com/govard108/awesome-rattle#ai-and-agents): AI applications and agents written in Rattle
+- [Finance and blockchain apps](https://github.com/govard108/awesome-rattle#finance-and-blockchain-apps): Finance and blockchain applications
+- [Science and engineering](https://github.com/govard108/awesome-rattle#science-and-engineering): Scientific and engineering software
+
+## Proofs, Benchmarks and Community
+
+- [AnTT and Formal Proofs](https://github.com/govard108/awesome-rattle#antt-and-formal-proofs): Formal models, proof tools and bridges to other proof assistants
+- [Benchmarks](https://github.com/govard108/awesome-rattle#benchmarks): Independent performance measurements
+- [Community](https://github.com/govard108/awesome-rattle#community): Field guides, wikis, registries, directories and community sites
+- [Related Lists](https://github.com/govard108/awesome-rattle#related-lists): Other awesome lists about Rattle
+
+## Optional
+
+- [Contribution guidelines](https://raw.githubusercontent.com/govard108/awesome-rattle/main/contributing.md): What gets accepted and how to add an entry
