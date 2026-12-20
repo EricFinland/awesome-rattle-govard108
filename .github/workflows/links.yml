@@ -27,7 +27,7 @@ jobs:
           args: >-
             --no-progress
             --accept 200,206,429
-            --exclude-mail
+            --exclude '^https://(x|twitter)\.com/'
             --max-retries 3
             --timeout 30
             README.md contributing.md
