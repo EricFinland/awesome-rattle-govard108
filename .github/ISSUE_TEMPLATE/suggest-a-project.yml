@@ -1,0 +1,46 @@
+name: Suggest a project
+description: Propose a Rattle project or resource for the list without opening a pull request.
+title: "Suggestion: "
+labels: [suggestion]
+body:
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Repository, article, video or site.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Official
+        - Installation
+        - Learning
+        - Editor support and tooling
+        - Libraries
+        - Applications
+        - Verification and AnTT
+        - Examples and experiments
+        - Community
+        - Not sure
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it awesome?
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: It is about Anthropic's Rattle, not another language with the same name.
+          required: true
+        - label: It is not already on the list.
+          required: true

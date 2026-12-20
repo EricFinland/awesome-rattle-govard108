@@ -1,0 +1,601 @@
+<div align="center">
+  <img src="media/banner.svg" width="880" alt="Awesome Rattle">
+  <br>
+  <br>
+  <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
+  <br>
+  <br>
+</div>
+
+> Projects, libraries, tools and learning material for **Rattle**, the verified systems programming language from Anthropic.
+
+Rattle is a Rust-like, dependently typed language whose compiler proves that programs are memory safe and match their `requires`/`ensures` contracts, all the way down to the bytes of the x86-64 executable. Proofs are checked by **AnTT**, a proof assistant based on cubical type theory that ships in the same repository. Anthropic released Rattle on December 17, 2026, as an unmaintained research preview.
+
+- **Platform:** x86-64 Linux with AVX2. Community ports below cover macOS, ARM64, Windows and WebAssembly.
+- **Install:** build from source with `./bootstrap.sh`, which takes about 4–6 hours, 32 GiB of RAM and 10 GB of disk. Prebuilt toolchains below save the wait.
+- **Build system:** Bazel. There is no official package manager yet.
+- **License:** Apache-2.0.
+
+> [!NOTE]
+> Several unrelated languages are also called Rattle, such as [DRH001/Rattle](https://github.com/DRH001/Rattle), [deino475/Rattle](https://github.com/deino475/Rattle) and [HavenSelph/rattlescript](https://github.com/HavenSelph/rattlescript). This list covers only Anthropic's Rattle.
+
+> [!WARNING]
+> The ecosystem is days old. Claims such as "proved", "0 axioms" or "verified down to the bytes" come from each project's authors and were not checked by this list. Rattle itself warns against using it in production.
+
+**Legend:** 🎖️ Official, from Anthropic. 🔥 More than 100 stars when added.
+
+## Contents
+
+- [Official](#official)
+  - [Repository and documentation](#repository-and-documentation)
+  - [Demos](#demos)
+  - [Built-in tools](#built-in-tools)
+- [Getting Started](#getting-started)
+  - [Prebuilt toolchains](#prebuilt-toolchains)
+  - [Containers and cloud](#containers-and-cloud)
+  - [Continuous integration](#continuous-integration)
+- [Learning](#learning)
+  - [Books and courses](#books-and-courses)
+  - [Tutorials and examples](#tutorials-and-examples)
+  - [Playgrounds](#playgrounds)
+  - [Articles](#articles)
+  - [News coverage](#news-coverage)
+  - [Discussions](#discussions)
+- [Editor Support](#editor-support)
+- [Tooling](#tooling)
+  - [Package managers and build](#package-managers-and-build)
+  - [Verification and auditing](#verification-and-auditing)
+  - [Migration and interop](#migration-and-interop)
+  - [AI agents and skills](#ai-agents-and-skills)
+- [Ports and Forks](#ports-and-forks)
+  - [macOS and ARM64](#macos-and-arm64)
+  - [Other platforms](#other-platforms)
+  - [Browser and WebAssembly](#browser-and-webassembly)
+  - [Community forks](#community-forks)
+- [Libraries](#libraries)
+  - [Async runtimes](#async-runtimes)
+  - [Web and networking](#web-and-networking)
+  - [Serialization and formats](#serialization-and-formats)
+  - [Text and Unicode](#text-and-unicode)
+  - [Cryptography](#cryptography)
+  - [Compression and images](#compression-and-images)
+  - [Data structures](#data-structures)
+  - [Math and machine learning](#math-and-machine-learning)
+  - [Databases](#databases)
+  - [Graphics, UI and physics](#graphics-ui-and-physics)
+  - [Command line](#command-line)
+  - [Finance and blockchain](#finance-and-blockchain)
+  - [Library collections](#library-collections)
+- [Applications](#applications)
+  - [Graphics, media and games](#graphics-media-and-games)
+  - [Developer tools](#developer-tools)
+  - [Servers and storage](#servers-and-storage)
+  - [Operating systems, emulators and compilers](#operating-systems-emulators-and-compilers)
+  - [AI and agents](#ai-and-agents)
+  - [Finance and blockchain apps](#finance-and-blockchain-apps)
+  - [Science and engineering](#science-and-engineering)
+- [AnTT and Formal Proofs](#antt-and-formal-proofs)
+- [Benchmarks](#benchmarks)
+- [Community](#community)
+
+## Official
+
+_Everything Anthropic published with the initial release. It all lives in one repository._
+
+### Repository and documentation
+
+- [anthropics/rattle](https://github.com/anthropics/rattle) 🎖️ - Compiler, standard library, AnTT proof assistant and x86 model in one Bazel monorepo.
+- [Guide](https://github.com/anthropics/rattle/blob/main/rattle/docs/GUIDE.md) 🎖️ - Tour of the language for Rust programmers, from setting up a crate to contracts and proofs.
+- [Reference](https://github.com/anthropics/rattle/blob/main/rattle/docs/REFERENCE.md) 🎖️ - Language reference.
+- [Writing proofs by hand](https://github.com/anthropics/rattle/blob/main/rattle/docs/BY_HAND.md) 🎖️ - Step-by-step separation-logic proof for code that follows raw pointers.
+- [Macros](https://github.com/anthropics/rattle/blob/main/rattle/docs/MACROS.md) 🎖️ - How macros write contracts, ghost members and marks such as `#[total]`.
+- [Threat model](https://github.com/anthropics/rattle/blob/main/rattle/docs/THREAT_MODEL.md) 🎖️ - What a successful verification does and doesn't guarantee.
+- [Rust dialect](https://github.com/anthropics/rattle/blob/main/rattle/tests/dialect/README.md) 🎖️ - How `#![dialect(Rust)]` compiles ordinary Rust code as sugar for Rattle.
+- [Bootstrap](https://github.com/anthropics/rattle/blob/main/rattle/bootstrap/README.md) 🎖️ - How the self-hosted compiler is built from scratch.
+- [AnTT primer](https://github.com/anthropics/rattle/blob/main/antt/docs/primer.md) 🎖️ - Introduction to the proof assistant behind Rattle's contracts.
+- [Related work](https://github.com/anthropics/rattle/blob/main/rattle/RELATED_WORK.md) 🎖️ - Ideas Rattle borrows from other compilers and verifiers, with attributions.
+- [Agent Skills](https://github.com/anthropics/rattle/tree/main/skills) 🎖️ - Skills that teach AI coding agents to write Rattle and AnTT.
+
+### Demos
+
+- [exprc](https://github.com/anthropics/rattle/blob/main/rattle/examples/exprc/README.md) 🎖️ - Small compiler proved correct end to end.
+- [zlib](https://github.com/anthropics/rattle/blob/main/rattle/examples/zlib/README.md) 🎖️ - Verified implementation of zlib compression.
+- [Ray tracer](https://github.com/anthropics/rattle/blob/main/rattle/examples/ray_tracer/README.md) 🎖️ - Verified path tracer.
+- [Mathlib in AnTT](https://github.com/anthropics/rattle/blob/main/antt/mathlib/README.md) 🎖️ - More than 230,000 theorems from Lean's Mathlib, translated and checked by AnTT.
+- [x86 examples](https://github.com/anthropics/rattle/blob/main/x86-model/x86-examples/README.md) 🎖️ - Linux, GCC, Doom and more running on the formal x86 model.
+- [x86 demo](https://github.com/anthropics/rattle/blob/main/x86-model/x86-demo/README.md) 🎖️ - Verified-compiler demo built in Lean on top of the x86 model.
+
+### Built-in tools
+
+- [Formatter](https://github.com/anthropics/rattle/tree/main/rattle/tools/format) 🎖️ - Source formatter, run with `bazel run //tools/format/cli:rattle_format`.
+- [AnTT editor grammars](https://github.com/anthropics/rattle/tree/main/antt/editors) 🎖️ - TextMate and tree-sitter grammars for `.antt` files.
+- [Developer tools](https://github.com/anthropics/rattle/tree/main/rattle/tools) 🎖️ - Profiler, tracer, stack-depth and frame analysis, and float constants.
+
+## Getting Started
+
+_The official bootstrap takes hours and needs 32 GiB of RAM. These projects get you a working compiler faster._
+
+### Prebuilt toolchains
+
+- [rattleup](https://github.com/mikamika06/rattleup) - Installer and prebuilt binaries for x86-64 Linux.
+- [rattle-prebuilt (Abreto)](https://github.com/Abreto/rattle-prebuilt) - Reproducible builds with a sudo-free install and a Chinese quick start.
+- [rattle-prebuilt (dvelkow)](https://github.com/dvelkow/rattle-prebuilt) - Compiler and standard library for offline setup.
+- [rattle-doctor](https://github.com/Zdgsd/rattle-doctor) - Read-only script that checks whether your machine or WSL2 can build Rattle.
+- [nix-rattle](https://github.com/sei40kr/nix-rattle) - Nix flake for the Rattle toolchain.
+- [mise-rattle](https://github.com/joojscript/mise-rattle) - Plugin for the mise version manager.
+- [antt (npm)](https://github.com/zeroae/antt) - AnTT executable, language server, standard library and docs as an npm package.
+
+### Containers and cloud
+
+- [rattle-toolchain](https://github.com/rattle-tools/rattle-toolchain) - Precompiled toolchain image for Docker and CI.
+- [rattle-workshop](https://github.com/pete-builds/rattle-workshop) - Tested container recipe for building the compiler, with notes on every trap.
+- [rattle-dev](https://github.com/fakhrul62/rattle-dev) - Docker image and dev container for VS Code and Codespaces.
+- [rattle-starter](https://github.com/AzrielTheHellrazor/rattle-starter) - One-command Docker and dev container setup with a sample AnTT proof.
+- [rattle-toolchain (ngmisl)](https://github.com/ngmisl/rattle-toolchain) - Podman and Docker image, bootstrapped once and reused anywhere.
+- [rattle-toolchain (martinshane)](https://github.com/martinshane/rattle-toolchain) - Prebuilt compiler image with a pinned recipe, provenance and checksums.
+- [rattle-azure-lab](https://github.com/lucebert/rattle-azure-lab) - Terraform setup for an Azure VM sized to build and test Rattle.
+
+### Continuous integration
+
+- [setup-rattle (rattle-tools)](https://github.com/rattle-tools/setup-rattle) - GitHub Action that installs a precompiled toolchain.
+- [setup-rattle (CS21B043)](https://github.com/CS21B043/setup-rattle) - GitHub Action with a hash-checked compiler that proves and builds your code.
+- [rattle-action](https://github.com/KevinTCoughlin/rattle-action) - Reusable workflow that builds code with both Rust and Rattle.
+
+## Learning
+
+_Community-written books, courses and articles. Rattle has no official tutorial beyond the guide._
+
+### Books and courses
+
+- [Proofs All the Way Down](https://jsl.github.io/rattle-book/) - Book on the ideas inside the Rattle compiler. ([Source](https://github.com/jsl/rattle-book))
+- [Rattle: A Beginner's Book of Proofs](https://github.com/lordxmen2k/Rattle-Book) - How to write software that proves it does what it says, alone or with an AI partner.
+- [rattlings](https://github.com/fkodom/rattlings) - Small exercises for reading and writing Rattle, in the spirit of rustlings.
+- [Rattle 101](https://github.com/Paulhb7/rattle-101) - Hands-on course with 12 lessons and real compiler output.
+- [Rattle for Rustaceans](https://github.com/dagoonline/rattle-for-rustaceans) - Course for developers who already know Rust.
+- [Rattle In-Depth](https://github.com/krpraveen0/rattle-in-depth-course) - Course on the compiler, AnTT proofs and x86 refinement.
+- [Learning Rust and Rattle](https://github.com/kmmuntasir/learning-rust-and-rattle) - Phone-friendly course that teaches both languages side by side.
+
+### Tutorials and examples
+
+- [Rattle by Example](https://rattlebyexample.com/) - 78 illustrated examples, from Hello World to contracts and proofs. ([Source](https://github.com/drpaneas/rattlebyexample))
+- [Rattle by Example for Rust programmers](https://mikamika06.github.io/rattle-by-example/) - Guide that maps Rust habits to Rattle. ([Source](https://github.com/mikamika06/rattle-by-example))
+- [Tests pass, the proof fails](https://github.com/shaonkabir8/rattle-by-example) - Runnable tour of bugs that unit tests miss and contracts catch.
+- [rattle-demos](https://github.com/wurly200a/rattle-demos) - Three versions of one program, showing how code, contracts and proofs change together.
+- [rattle-examples](https://github.com/rattle-tools/rattle-examples) - Proofs that pass next to proofs the checker rejects.
+- [rattle-example](https://github.com/luojia65/rattle-example) - Minimal project that builds outside the official monorepo.
+- [rattle-guide](https://github.com/ChinmayBhattt/rattle-guide) - Beginner's guide with diagrams and a starter template.
+- [Simple tutorial](https://github.com/tnakae/rattle-simple-tutorial) - Rattle and AnTT by retyping examples, in English and Japanese.
+- [Rattle tutorial (Chinese)](https://github.com/lispking/rattle-tutorial) - Online tutorial on the language and program verification.
+- [Rattle examples (Persian)](https://github.com/Beig-Rules/rattle-examples-fa) - Verified contract samples with Persian and English explanations.
+- [Rattle, deux langages (French)](https://github.com/valorisa/Rattle-Two-Languages) - Guide to both languages named Rattle, with runnable examples.
+
+### Playgrounds
+
+- [rattle-playground (mikamika06)](https://github.com/mikamika06/rattle-playground) - Write, verify and run Rattle in the browser.
+- [rattle-playground (Mereithhh)](https://github.com/Mereithhh/rattle-playground) - Cloud playground with a 10-minute tour and playable verified demos.
+- [rattle-playground (huseyinasan)](https://github.com/huseyinasan/rattle-playground) - Five guided experiments on specifications and counterexamples.
+- [rattle-tab](https://github.com/yacinealloul/rattle-tab) - AnTT compiled to WebAssembly: paste a proof and your browser checks it.
+- [rattlelab](https://github.com/vaibhavmule/rattlelab) - Interactive lab comparing tests with proofs.
+
+### Articles
+
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/) - Where a verified parser still went wrong, and why the proofs allowed it.
+- [We gave Rattle the wrong business rule. The proof passed.](https://kellerai.io/resources/rattle-business-rule) - Proofs check code against the spec, not the spec against intent.
+- [Where the tokens go in verified code](https://chakibbelgaid.com/writing/rattle-zlib-tokens/) - Measures how much of Rattle's zlib is proof versus code.
+- [I built Cargo for Rattle, then tested where formal proofs stop](https://adamm285-dev.github.io/rattle-scales/) - Lessons from writing a package manager in Rattle.
+- [I benchmarked Rattle against C, Rust and Java](https://dhananjayan.com/blog/rattle-benchmarks) - Performance comparison with published code.
+- [Rewriting everything in Rust to rewrite it again in Rattle](https://til.andrew-quinn.me/posts/rewriting-everything-i-have-ever-built-in-rust-so-i-can-rewrite-it-again-in-rattle/) - Porting personal projects through the Rust dialect.
+- [Don't read the code, prove it](https://vanja.io/anthropic-rattle/) - Overview of what Rattle changes about code review.
+- [Rattle vs Rust](https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes) - Comparison for Rust developers.
+- [The sacred object in mathematics](https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276) - Background on the AnTT proof of the Generalized Riemann Hypothesis.
+
+### News coverage
+
+- [RuntimeWire](https://runtimewire.com/article/anthropic-makes-rust-like-rattle-public-as-an-unmaintained-research-preview) - Release announcement and context.
+- [OfficeChai](https://officechai.com/ai/anthropic-releases-rattle-a-rust-like-language-built-to-prove-ai-written-code-is-correct/) - Rattle as a way to prove AI-written code correct.
+- [explainx.ai](https://explainx.ai/blog/anthropic-rattle-verified-rust-like-language-antt-proof-checker-x86-model-research-preview-december-2026) - Explainer on the language, AnTT and the x86 model.
+- [AI Weekly](https://aiweekly.co/alerts/anthropic-releases-rattle-verified-rust-like-systems-language) - Short release note.
+
+### Discussions
+
+- [Hacker News: Anthropic's Rattle Language](https://news.ycombinator.com/item?id=50953345) - Launch thread with more than 450 comments.
+- [Hacker News: Three bugs in a verified parser](https://news.ycombinator.com/item?id=50958822) - Debate on what verification can and can't promise.
+- [Creators' announcement](https://x.com/sujayakar314/status/2133978343532011879) - Post from one of the language's authors.
+
+## Editor Support
+
+_Syntax highlighting, language servers and grammars. None of these are official, apart from the AnTT grammars in the official repository._
+
+- [rattle-lsp (oxura)](https://github.com/oxura/rattle-lsp) - Language server written in Rattle, with compiler-backed code intelligence and structural editing.
+- [rattlekit](https://github.com/ohernandezdev/rattlekit) - Language server, linter and plugins for VS Code, Neovim, Helix, Zed, Emacs and JetBrains.
+- [rattle-lsp (wamra)](https://github.com/wamra/rattle-lsp) - Definitions, references, hover with contracts, call hierarchy and safe rename.
+- [rattle-editors](https://github.com/christopherkarani/rattle-editors) - Tree-sitter grammar with VS Code, Neovim and Helix support and AnTT highlighting inside contracts.
+- [vscode-rattle](https://github.com/liubf21/vscode-rattle) - VS Code extension for `.rt` and `.antt` files with an open-goal proof explorer.
+- [rattle-vscode](https://github.com/fakhrul62/rattle-vscode) - VS Code highlighting with contracts shown as AnTT, plus snippets.
+- [tree-sitter-rattle](https://github.com/fakhrul62/tree-sitter-rattle) - Tree-sitter grammar that parses 99.97% of the `.rt` files in the official repository.
+- [tree-sitter-antt](https://github.com/edom-editor/tree-sitter-antt) - Tree-sitter grammar for AnTT.
+- [sublime-rattle](https://github.com/aahmed-se/sublime-rattle) - Syntax highlighting for Sublime Text.
+- [rattle-ast-grep](https://github.com/IVRZ-da/rattle-ast-grep) - Structural search and rewrite rules for ast-grep.
+- [SpecGuard](https://github.com/ozayyyy/SpecGuard) - Linter that catches vacuous and misleading contracts.
+
+## Tooling
+
+_Rattle ships with Bazel and nothing else. The community is filling in package managers, auditors and migration helpers._
+
+### Package managers and build
+
+- [maraca](https://github.com/apenugon/maraca) - Cargo-like package manager and toolchain manager that doesn't need Bazel. ([Registry](https://maraca.dev))
+- [rattle-scales](https://github.com/adamm285-dev/rattle-scales) - Package manager without Bazel, with a proved build planner and a spec auditor.
+- [crotalus](https://github.com/nuthatch-org/crotalus) - Cargo-like manifests and lock files with Bazel and proof orchestration.
+- [snekpm](https://github.com/snekpm/snekpm) - Package manager with a built-in trust audit.
+- [rattle-pm](https://github.com/Zdgsd/rattle-pm) - Lock-file-first package manager prototype.
+- [rattle-package](https://github.com/rattle-tools/rattle-package) - Manifests, semver resolver, lock file, build, verify and test commands.
+- [hiss](https://github.com/mikamika06/hiss) - Cargo-like build tool.
+- [rules_rattle](https://github.com/TraceMachina/rules_rattle) - Bazel rules for Rattle projects.
+- [cargo-rattle](https://github.com/cB-Sigma/cargo-rattle) - Use verified Rattle libraries from Rust and Cargo.
+
+### Verification and auditing
+
+- [rattle-kit](https://github.com/bordumb/rattle-kit) - Audits the trusted base and axioms, and fuzzes binaries against the x86 model.
+- [rattle-specgap](https://github.com/Mukkandi-Sridhar/rattle-specgap) - Differential testing of AnTT's two kernels and a search for gaps between spec and intent.
+- [rattle-audit](https://github.com/dhruvildarji/rattle-audit) - Lists what a human still has to review in a proved program.
+- [rattle-explain](https://github.com/Socialpranker/rattle-explain) - Shows on each pull request which wrong code your contracts still accept.
+- [Rattle-Attest](https://github.com/ozayyyy/Rattle-Attest) - Checks the axioms and trusted base of verified programs in CI.
+- [rattle-smith](https://github.com/junxzm1990/rattle-smith) - Csmith-style random program generator and differential test harness.
+- [x86-model-difffuzz](https://github.com/kaito-zero/x86-model-difffuzz) - Tests the formal x86 model against a real CPU.
+- [codeql-rattle](https://github.com/flisk-sh/codeql-rattle) - Rattle checks that report to GitHub code scanning through SARIF.
+- [rattle-ffi-check](https://github.com/LiyangWan/rattle-ffi-check) - Checks `extern "C"` imports against C headers before linking.
+- [rattle-frost](https://github.com/keithadler/rattle-frost) - Plain-English summary of what proofs allow, capability diffs and seccomp filters.
+- [rattle-harness](https://github.com/pandalee99/rattle-harness) - Runs single tests, reruns failures and splits suites across CI workers.
+- [rattle-witness](https://github.com/burhankhatri/rattle-witness) - Checks contracts against existing tests and independent examples.
+- [rattle-proof-viewer](https://github.com/E174-nakamura/rattle-proof-viewer) - Web viewer that colors each function by verification status.
+- [rattle-debug](https://github.com/MacHatter1/rattle-debug) - Local proof debugger that shows failed goals beside the source.
+- [rattle-mutate](https://github.com/MacHatter1/rattle-mutate) - Mutation testing: shows which edits slip past the verifier.
+- [rattle-diff](https://github.com/MacHatter1/rattle-diff) - Reviews contract changes in a pull request.
+- [rattle-lens](https://github.com/MacHatter1/rattle-lens) - Map of functions, contracts, assumptions and proof dependencies.
+
+### Migration and interop
+
+- [rattle-anything](https://github.com/fatihuzuntas/rattle-anything) - Port code to Rattle, compare it with the original, then prove its contracts.
+- [rust2rattle](https://github.com/cykaan/rust2rattle) - Splits a Rust project into a thin I/O shell and a provable pure core.
+- [rattle-ready](https://github.com/Jenak26/rattle-ready) - Checks whether a Rust codebase is ready for Rattle.
+- [does-it-work-on-rattle](https://github.com/Se9uencer/does-it-work-on-rattle) - The 100 most downloaded Rust crates tried on Rattle, and what stops them.
+- [rust-on-rattle](https://github.com/vibed-and-tested/rust-on-rattle) - Experiments compiling ordinary Rust with the Rattle compiler.
+- [typescript-rattle](https://github.com/Anveio/typescript-rattle) - Incremental TypeScript to Rattle migration on Bun.
+- [ts-prove](https://github.com/Anveio/ts-prove) - JSDoc contracts for existing TypeScript, turned into Rattle proofs.
+- [rattle-mir2c](https://github.com/cokeandrice/rattle-mir2c) - Translates Rattle MIR to C11 for small integer kernels.
+
+### AI agents and skills
+
+- [proofloop](https://github.com/vpetreski/proofloop) - Claude writes the code and the proof, AnTT decides, and you only read the spec.
+- [proofbench](https://github.com/archit15singh/proofbench) - 100 AnTT proof-repair tasks for comparing coding agents.
+- [rattle-assure](https://github.com/EuanSmith2/rattle-assure) - Catches agents that fake proofs.
+- [rattle-and-agent-skills](https://github.com/rattle-tools/rattle-and-agent-skills) - Rattle contracts that enforce behavior policies for Agent Skills.
+- [understanding-rattle](https://github.com/Devanshupardeshi/understanding-rattle) - Skill that guides an agent from requirements to a complete Rattle program.
+- [rattle-claude-plugin](https://github.com/fakhrul62/rattle-claude-plugin) - Claude Code plugin for working with Rattle.
+- [rattle-skill](https://github.com/gizmax/rattle-skill) - Agent skill for writing and proving Rattle code.
+- [rattle-mcp-server](https://github.com/martinshane/rattle-mcp-server) - MCP server written in Rattle that reports GitHub pull request status.
+- [rattle-lora](https://github.com/JMHenri/rattle-lora) - Rattle-100 benchmark and a LoRA fine-tune for Rattle code generation.
+
+## Ports and Forks
+
+_The official compiler only targets x86-64 Linux, and Anthropic doesn't accept contributions. The community ports and maintains it instead._
+
+### macOS and ARM64
+
+- [rattle-arm (jiayaoqijia)](https://github.com/jiayaoqijia/rattle-arm) - Write, prove and run Rattle natively on Apple silicon.
+- [rattle (punnerud)](https://github.com/punnerud/rattle) - Self-hosting port to native arm64 macOS.
+- [rattle (xymoxy)](https://github.com/xymoxy/rattle) - Self-hosted Apple silicon port of the compiler and AnTT.
+- [rattle-arm64 (bruce3401)](https://github.com/bruce3401/rattle-arm64) - Experimental ARM64 backend, starting with macOS.
+- [rattle-mac](https://github.com/saadfikri/rattle-mac) - Native ARM64 macOS build with a precompiled standard library.
+- [rattle-arm64 (Droptops)](https://github.com/Droptops/rattle-arm64) - Native AArch64 Linux port for DGX Spark-class machines.
+- [Mojave-Rattle](https://github.com/jsschrstrcks1/Mojave-Rattle) - AnTT proof checking natively on arm64 macOS.
+- [antt-macos](https://github.com/hehamalainen/antt-macos) - Both AnTT proof checkers on Apple silicon.
+
+### Other platforms
+
+- [rattle-power](https://github.com/Scottcjn/rattle-power) - Backends and processor models for POWER, ARM64 Linux, macOS and MIPS64.
+- [rattle-windows-compiler](https://github.com/olekspa/rattle-windows-compiler) - Native Windows x64 port of the compiler and AnTT.
+- [rattle-win](https://github.com/mohamedmastouri-hue/rattle-win) - Runs Rattle's Linux binaries on Windows without WSL.
+- [rattle-android-arm64](https://github.com/kez-lab/rattle-android-arm64) - AArch64 backend linked straight into Android through JNI.
+
+### Browser and WebAssembly
+
+- [rattle-wasm (mikamika06)](https://github.com/mikamika06/rattle-wasm) - WebAssembly backend for the compiler, demoed with a voxel game.
+- [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Runs a static x86-64 Linux executable in a browser tab.
+- [rattle-wasm (justbecauselabs)](https://github.com/justbecauselabs/rattle-wasm) - Rattle's path tracer running in the browser.
+
+### Community forks
+
+- [Open Rattle](https://github.com/openrattleorg/rattle) - Most active fork, open to contributions, with more than a thousand commits on top of upstream. ([Website](https://openrattle.org))
+- [rattlelang/rattle](https://github.com/rattlelang/rattle) - Community fork that tracks upstream and develops independently.
+- [chigwell/rattle](https://github.com/chigwell/rattle) - Maintained fork that accepts pull requests.
+
+## Libraries
+
+_Most libraries ship AnTT proofs of what they compute. Many are ports of well-known Rust crates and keep the original interface._
+
+### Async runtimes
+
+- [ratio](https://github.com/xuckless/ratio) - Runtime on io_uring with stackless tasks on work-stealing workers.
+- [rattle-async](https://github.com/danieljohnmorris/rattle-async) - Lock-free runtime with AnTT-verified reactor modes.
+- [rokio](https://github.com/KiwiPopLLC/rokio) - Experimental Tokio-style runtime.
+- [kyodo](https://github.com/zycbobby/kyodo) - Single-threaded epoll runtime with async synchronization primitives.
+- [coil](https://github.com/chalfel/coil) - Thread-per-core executor with timers, channels and TCP.
+- [otp-rattle](https://github.com/jaher/otp-rattle) - Erlang/OTP runtime and behaviours, modelled and proved in AnTT.
+
+### Web and networking
+
+- [rattly](https://github.com/boracomet/rattly) - Gin-style web framework with routing, middleware, sessions, JWT and RBAC on the standard library alone.
+- [keratine](https://github.com/benelog/keratine) - Web framework.
+- [rattle-api](https://github.com/umairhaider/rattle-api) - HTTP API framework with extractors, OpenAPI docs, TLS, HTTP/2 and WebSockets.
+- [cascabel](https://github.com/jsl/cascabel) - Web framework where contracts are the reviewed product and implementations are generated.
+- [rwf](https://github.com/vcombey/rwf) - Typed HTML, OpenAPI routes and PostgreSQL.
+- [hum](https://github.com/Hardt-LLC/hum) - One router for HTML and JSON APIs, with OpenAPI schemas derived from types.
+- [akashi](https://github.com/relationalproof/akashi) - HTTP framework with a verified radix router.
+- [rattle-web](https://github.com/jorgsowa/rattle-web) - Small framework with a proved path from request bytes to response bytes.
+- [RattleWire](https://github.com/relationalproof/RattleWire) - HTTP and WebSocket library.
+- [rattle-h2](https://github.com/danieljohnmorris/rattle-h2) - HTTP/2 and WebSocket with a proved cap on the Rapid Reset attack.
+- [rattle-pack](https://github.com/jrusso1020/rattle-pack) - HTTP/1.1, PostgreSQL, property testing and I/O fault injection.
+- [rattle-tls (safdafang)](https://github.com/safdafang/rattle-tls) - Sans-IO TLS 1.3 with hybrid post-quantum key exchange.
+- [rattle-tls (danieljohnmorris)](https://github.com/danieljohnmorris/rattle-tls) - TLS 1.3 without C code, tested live against OpenSSL.
+- [rattle-https-tls](https://github.com/martinshane/rattle-https-tls) - HTTPS client built on BearSSL.
+- [rattle-dns](https://github.com/safdafang/rattle-dns) - Zero-allocation DNS wire-format parser and serializer.
+- [percent-encoding-rattle](https://github.com/jiayaoqijia/percent-encoding-rattle) - URL percent-encoding, proved for every input.
+- [form_urlencoded-rattle](https://github.com/jiayaoqijia/form_urlencoded-rattle) - Web form data, proved against the URL standard.
+- [httpdate-rattle](https://github.com/jiayaoqijia/httpdate-rattle) - HTTP header dates, proved against the calendar rules.
+
+### Serialization and formats
+
+- [coilson](https://github.com/iluebbe/coilson) - JSON with contracts that say exactly which texts are accepted, and as what.
+- [rason](https://github.com/relationalproof/rason) - JSON with borrowed strings and typed derives.
+- [rattle-json (chigwell)](https://github.com/chigwell/rattle-json) - Read, search, edit and write JSON.
+- [rattle-json-library](https://github.com/martinshane/rattle-json-library) - Bounded JSON reading and writing with duplicate-safe lookups.
+- [ravel](https://github.com/KiwiPopLLC/ravel) - Format-independent serialization framework. ([JSON](https://github.com/KiwiPopLLC/ravel-json))
+- [coilproto](https://github.com/iluebbe/coilproto) - Protocol Buffers wire format, proved to read back what it wrote.
+- [parquet-rt](https://github.com/relationalproof/parquet-rt) - Parquet reader and writer, tested against arrow-rs.
+- [rattle-columnar](https://github.com/Zu67/rattle-columnar) - Apache Arrow columnar execution with AVX-512.
+- [rattle-markdown](https://github.com/VarunChopra261/rattle-markdown) - Markdown to HTML, proved free of script injection.
+- [base64-rattle](https://github.com/jiayaoqijia/base64-rattle) - Base64 with SIMD, proved against RFC 4648.
+- [uuid-rattle](https://github.com/jiayaoqijia/uuid-rattle) - UUIDs, proved against RFC 9562.
+- [semver-rattle](https://github.com/jiayaoqijia/semver-rattle) - Semantic versions and Cargo requirements.
+- [bytes-rattle](https://github.com/jiayaoqijia/bytes-rattle) - Shared byte buffers with the interface of the `bytes` crate.
+- [byteorder-rattle](https://github.com/jiayaoqijia/byteorder-rattle) - Big-endian and little-endian numbers.
+- [leb128-rattle](https://github.com/jiayaoqijia/leb128-rattle) - Variable-length integers.
+
+### Text and Unicode
+
+- [coilregex](https://github.com/iluebbe/coilregex) - Regular expressions, proved to find the first match and its longest end.
+- [aho-corasick-rattle](https://github.com/jiayaoqijia/aho-corasick-rattle) - Multi-pattern search, proved to find exactly the right matches.
+- [memchr-rattle](https://github.com/jiayaoqijia/memchr-rattle) - AVX2 byte and substring search.
+- [unicode-normalization-rattle](https://github.com/jiayaoqijia/unicode-normalization-rattle) - NFC, NFD, NFKC and NFKD, proved against the Unicode standard.
+- [unicode-ident-rattle](https://github.com/jiayaoqijia/unicode-ident-rattle) - Identifier character classes, proved for every code point.
+- [heck-rattle](https://github.com/jiayaoqijia/heck-rattle) - Case conversions such as snake_case and CamelCase for all of Unicode.
+- [strsim-rattle](https://github.com/jiayaoqijia/strsim-rattle) - Levenshtein and Damerau-Levenshtein distances.
+- [zmij-rattle](https://github.com/jiayaoqijia/zmij-rattle) - Shortest round-trip float-to-text conversion.
+- [rtik](https://github.com/Constantine3/rtik) - Tiktoken tokenizer with Python bindings.
+- [rattle-hyphenation](https://github.com/MaratLOTR/rattle-hyphenation) - Hyphenation in six languages, inspired by Pyphen.
+- [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Korean text utilities, ported from es-hangul.
+
+### Cryptography
+
+- [openssl-rattle](https://github.com/jiayaoqijia/openssl-rattle) - SHA-2, SHA-3, HMAC, HKDF, AES-GCM and ChaCha20-Poly1305, proved against their standards.
+- [pqc-rattle](https://github.com/jiayaoqijia/pqc-rattle) - ML-KEM, ML-DSA, SLH-DSA, Falcon and HQC with hybrids for TLS and SSH.
+- [rattle-crypto](https://github.com/safdafang/rattle-crypto) - Classical and post-quantum primitives with SIMD.
+- [rattle-noise](https://github.com/safdafang/rattle-noise) - Noise Protocol Framework with hybrid post-quantum handshakes.
+- [rattle-x509](https://github.com/safdafang/rattle-x509) - Strict ASN.1 DER parser and X.509 certificate validator.
+- [rattle-mlkem](https://github.com/mikekelly/rattle-mlkem) - ML-KEM (FIPS 203), ported from SymCrypt.
+- [mlkem-rattle](https://github.com/kriskwiatkowski/mlkem-rattle) - ML-KEM (FIPS 203).
+- [rattle-mldsa](https://github.com/mikekelly/rattle-mldsa) - ML-DSA (FIPS 204), ported from libcrux.
+- [rattle-x25519](https://github.com/mikekelly/rattle-x25519) - X25519, ported from HACL* and proved for every input.
+- [rattle-ed448](https://github.com/mikekelly/rattle-ed448) - Ed448 signatures.
+- [rattle-p384](https://github.com/mikekelly/rattle-p384) - P-384 ECDH and ECDSA.
+- [ed25519-dalek-rattle](https://github.com/jiayaoqijia/ed25519-dalek-rattle) - Ed25519 signatures with the interface of `ed25519-dalek`.
+- [rattle-sha2](https://github.com/mikekelly/rattle-sha2) - SHA-384, SHA-512 and HMAC, ported from HACL*.
+- [rattle-sha3](https://github.com/mikekelly/rattle-sha3) - SHA-3 and SHAKE (FIPS 202).
+- [blake3-rattle](https://github.com/jiayaoqijia/blake3-rattle) - BLAKE3 hashing.
+- [chacha20-rattle](https://github.com/jiayaoqijia/chacha20-rattle) - ChaCha20 and XChaCha20, proved against RFC 8439.
+- [sidewinder](https://github.com/oddurs/sidewinder) - AVX2 ChaCha20.
+
+### Compression and images
+
+- [rattle-lz4 (liubf21)](https://github.com/liubf21/rattle-lz4) - LZ4 with an AVX2 decompressor, byte-compatible with liblz4.
+- [rattle-lz4 (safdafang)](https://github.com/safdafang/rattle-lz4) - Zero-allocation LZ4 block and frame format.
+- [qoi](https://github.com/ThomasParas/qoi) - Encoder and decoder for the QOI image format, proved against a formal spec.
+- [libultrahdr-rattle](https://github.com/Enter-tainer/libultrahdr-rattle) - Rewrite of Google's Ultra HDR gain-map JPEG library.
+- [coiltile](https://github.com/iluebbe/coiltile) - QR codes, proved to read back the encoded text.
+
+### Data structures
+
+- [indexmap-rattle](https://github.com/jiayaoqijia/indexmap-rattle) - Hash map and set that keep insertion order.
+- [smallvec-rattle](https://github.com/jiayaoqijia/smallvec-rattle) - Short vectors without allocation.
+- [arrayvec-rattle](https://github.com/jiayaoqijia/arrayvec-rattle) - Fixed-capacity vector and string.
+- [slab-rattle](https://github.com/jiayaoqijia/slab-rattle) - Stable keys for stored values.
+- [lru-rattle](https://github.com/jiayaoqijia/lru-rattle) - Least-recently-used cache.
+- [fixedbitset-rattle](https://github.com/jiayaoqijia/fixedbitset-rattle) - Bit sets of small numbers.
+- [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - Roaring bitmaps with benchmarks against C and Rust.
+- [coilmend](https://github.com/iluebbe/coilmend) - Reed-Solomon error correction.
+
+### Math and machine learning
+
+- [ml-with-rattle](https://github.com/ZW471/ml-with-rattle) - Tensors, autograd, layers, plotting and CUDA.
+- [rattle-ode](https://github.com/vicgalle/rattle-ode) - ODE solvers with proved accuracy and floating-point error bounds.
+- [num-bigint-rattle](https://github.com/jiayaoqijia/num-bigint-rattle) - Arbitrary-size integers with the interface of `num-bigint`.
+- [coilbig](https://github.com/iluebbe/coilbig) - Arbitrary-size integers, proved exact.
+- [sattle](https://github.com/ozanerdem/sattle) - Programmable SAT solver.
+- [verified-trajectories](https://github.com/allwinlucious/verified-trajectories) - Motion trajectory generation, with math in Lean and code in Rattle.
+- [rattleR](https://github.com/oryxonchain/rattleR) - Selected R operations, tested against GNU R.
+
+### Databases
+
+- [JomoDB_rattle](https://github.com/ryogrid/JomoDB_rattle) - Embedded transactional key-value database.
+- [rokio-postgres](https://github.com/KiwiPopLLC/rokio-postgres) - Async PostgreSQL client for rokio.
+- [fang (chalfel)](https://github.com/chalfel/fang) - PostgreSQL driver with SCRAM authentication and pipelining.
+- [rattle-postgres](https://github.com/jtrefry/rattle-postgres) - PostgreSQL client over TCP.
+- [rattle-db](https://github.com/rattle-tools/rattle-db) - SQL query builder and PostgreSQL wire codec.
+
+### Graphics, UI and physics
+
+- [rpui](https://github.com/avias8/rpui) - GPUI-style UI toolkit.
+- [plumb](https://github.com/smol-hu/plumb) - Fixed-point 2D rigid-body physics, proved free of overflow and panics.
+- [rattlegpu](https://github.com/WmjXiaoJun/rattlegpu) - Rewrite of wgpu with a proved WebGPU validation core.
+- [rattle-vulkan](https://github.com/Raikzer/rattle-vulkan) - Vulkan bindings generated from ash.
+- [OpenGL in Rattle](https://github.com/haow85/OpenGL_in_Rattle) - OpenGL bindings and examples.
+
+### Command line
+
+- [clasp](https://github.com/clasp-rt/clasp) - Zero-dependency argument parser.
+- [ratterm](https://github.com/KakiGit/ratterm) - Terminal I/O in the style of crossterm.
+
+### Finance and blockchain
+
+- [rattle-fin](https://github.com/apenugon/rattle-fin) - Money, allocation, ledgers and lots, with no axioms or proof holes.
+- [rattle-mm](https://github.com/bruce3401/rattle-mm) - Market-making research kernels.
+- [wisp-rattle](https://github.com/usewisp/wisp-rattle) - Dependency-free Groth16 prover for Solana privacy.
+- [Rattle-Solana-Client](https://github.com/RattleSolana/Rattle-Solana-Client) - Solana client library.
+
+### Library collections
+
+- [rattle-libs](https://github.com/johnpyp/rattle-libs) - Standalone libraries, command-line tools and examples built with Bazel.
+- [rattle-seeds](https://github.com/apenugon/rattle-seeds) - Verified base packages for maraca: HTTP, TLS 1.3, crypto, JSON, TOML and more.
+
+## Applications
+
+_Programs written in Rattle, from weekend experiments to projects with real users._
+
+### Graphics, media and games
+
+- [bob](https://github.com/Bndrwe/bob) 🔥 - Modeling, lighting and path tracing in 3D for AI agents, in one 1.1 MB file.
+- [andrewframes](https://github.com/Bndrwe/andrewframes) 🔥 - Motion graphics from a text file, rendered without a browser.
+- [Sculta](https://github.com/ShuaixinHuang/sculta-rattle) 🔥 - Parametric 3D modeling engine that AI assistants drive over MCP.
+- [aino](https://github.com/draukabez/aino) - Photoshop-style editor with layers, masks and PSD export.
+- [Music Box](https://github.com/IndyWH/music-box-tracker) - Amiga-style four-channel tracker for ProTracker MOD files.
+- [FangEngine](https://github.com/Amir-BK/FangEngine) - Minimal software 3D engine with an asteroids game.
+- [RattleSnake](https://github.com/SamG-Coder/RattleSnake) - Native Win64 software renderer. ([Demos](https://github.com/SamG-Coder/RattleSnake-Demos))
+- [lanternwold](https://github.com/mikamika06/lanternwold) - Voxel sandbox game that also runs in the browser.
+- [rattle-chess](https://github.com/tforgach/rattle-chess) - Chess engine whose moves are proved legal.
+- [zerochrome](https://github.com/codejunkie99/zerochrome) - Programmatic video engine without a browser.
+- [rattledoc](https://github.com/codejunkie99/rattledoc) - PDF and slide-deck layout engine.
+- [veltrix](https://github.com/xiaokaizhou/veltrix) - Parametric CAD engine with an MCP server.
+- [rattleform](https://github.com/Rito-w/rattleform) - Headless 3D engine for AI agents with GLB export.
+- [rattle-blender-win64](https://github.com/olekspa/rattle-blender-win64) - Windows modeling and rendering based on bob.
+- [evenstep](https://github.com/ngomes82/evenstep) - Deterministic 2D physics engine for simulation experiments.
+- [rattle-files](https://github.com/malazooads-blip/rattle-files) - Linux file manager and media viewer with GTK 3 and GStreamer.
+- [termpire-rattle](https://github.com/KakiGit/termpire-rattle) - Auto-playing bullet-heaven game in the terminal.
+
+### Developer tools
+
+- [ratgrep](https://github.com/saromanov/ratgrep) - File search compatible with ripgrep.
+- [fang (mikestangdevs)](https://github.com/mikestangdevs/fang) - Recursive regex search with SIMD.
+- [rjq](https://github.com/AnshulDesai/rjq) - Rewrite of jq with its known bugs fixed.
+- [rjaq](https://github.com/Constantine3/rjaq) - Processor in the style of jq for large JSONL agent traces.
+- [beads_rattle](https://github.com/Dicklesworthstone/beads_rattle) - Port of beads_rust with every command proved equal to its spec.
+- [formspec](https://github.com/shiqimei/formspec) - Requirements DSL that generates AnTT contracts.
+- [rattle-pgfmt](https://github.com/macalinao/rattle-pgfmt) - PostgreSQL formatter prototype.
+- [phi-scrub](https://github.com/SippinOnDuty/phi-scrub) - Removes personal data from call and chat transcripts.
+- [verifconf](https://github.com/AVALON-NETWORK/verifconf) - Checker for `sshd_config` and `sudoers` with a proved-total parser.
+- [HonkSec](https://github.com/blairbbell/HonkSec) - Homelab security toolkit, starting with a UniFi honeypot.
+- [WireWitness](https://github.com/nazeeh111/WireWitness) - FPGA failure detectors compiled from RTL.
+
+### Servers and storage
+
+- [RattleSQL](https://github.com/RattleSQL/RattleSQL) - SQLite rebuilt from scratch.
+- [qedb](https://github.com/relationalproof/qedb) - SQL database with a B+ tree, WAL and snapshot isolation.
+- [RattleKV](https://github.com/relationalproof/RattleKV) - In-memory key-value server speaking a subset of Redis RESP2.
+- [ratdis](https://github.com/mikolalysenko/ratdis) - Minimal Redis-compatible cache.
+- [ratgnix](https://github.com/mikolalysenko/ratgnix) - Minimal nginx-like reverse proxy and load balancer.
+- [rattle-edge-gate](https://github.com/creativeheadz/rattle-edge-gate) - Reverse proxy, auth gate, rate limiter and secret masker.
+- [rattle-short](https://github.com/lee-lou2/rattle-short) - URL shortener backed by PostgreSQL.
+- [rattle-ledger](https://github.com/aahmed-se/rattle-ledger) - BookKeeper-inspired replicated ledger with quorum proofs.
+- [rablog](https://github.com/nwnuyhs/rablog) - Static blog generator with RSS and sitemaps.
+
+### Operating systems, emulators and compilers
+
+- [rex](https://github.com/iritur/rex) - Operating system whose contracts are proved on every build.
+- [RattleOS](https://github.com/johnmai-dev/RattleOS) - Operating system written from scratch.
+- [LenaOS-Rattle](https://github.com/hipparchus2000/LenaOS-Rattle) - Port of LenaOS.
+- [ratnes](https://github.com/mikolalysenko/ratnes) - Hardware-accurate NES emulator that doubles as a formal semantics of the console.
+- [rattletoads](https://github.com/sadovsky/rattletoads) - Verified NES emulator.
+- [rattle-wasm-runtime](https://github.com/saggl/rattle-wasm-runtime) - WebAssembly 1.0 decoder with AnTT proofs.
+- [TsRT](https://github.com/mejiasd3v/TsRT) - Experimental compiler for a subset of TypeScript.
+- [bend2rattle](https://github.com/audreyt/bend2rattle) - Bend 2 to Rattle and AnTT translator with replayable certificates.
+- [rattle-decomp](https://github.com/VoidingWarranties/rattle-decomp) - x86 to Rattle MIR decompiler.
+
+### AI and agents
+
+- [Rattlesnake](https://github.com/BChrisUCC/Rattlesnake) - LLM inference engine in Rattle and CUDA for consumer GPUs.
+- [llm.rattle](https://github.com/bruce3401/llm.rattle) - Small LLaMA inference engine with a proved INT8 dot product.
+- [ratchet](https://github.com/h1km4t1ll0/ratchet) - Self-hosted AI agent with programmable tools and shared memory.
+- [lector](https://github.com/olivetty/lector) - Web reader that turns pages into Markdown for AI agents.
+- [certus](https://github.com/relationalproof/certus) - Browser runtime for AI agents.
+- [Kirchhoff](https://github.com/PLUGS-Alliance/Kirchhoff) - Circuit board designer for agents with proved design checks.
+- [rattle-agent](https://github.com/Zdgsd/rattle-agent) - Module-by-module port of the opencode agent.
+
+### Finance and blockchain apps
+
+- [opentick](https://github.com/RitOnchain/opentick) 🔥 - Open-source TradingView alternative in one native binary.
+- [terminal-zero](https://github.com/RitOnchain/terminal-zero) - Bloomberg Terminal alternative with 46 free data sources.
+- [rattlec](https://github.com/RattleSolana/rattlec) - Compiler from Rattle to Solana sBPF.
+- [Rattler](https://github.com/RattleSolana/Rattler) - Framework for writing Solana programs.
+- [rattlesnake](https://github.com/BastianMIllan/rattlesnake) - Solana sBPF interpreter proved equal to a formal specification.
+- [eth-rattle](https://github.com/jiayaoqijia/eth-rattle) - Ethereum execution core proved free of undefined behavior.
+- [evm-rattle](https://github.com/jiayaoqijia/evm-rattle) - EVM with all 149 opcodes proved against their specification.
+- [leanVM-rattle](https://github.com/jiayaoqijia/leanVM-rattle) - Ethereum's post-quantum zkVM.
+- [coldrattle](https://github.com/augustesirois/coldrattle) - Quantum-safe Solana vault.
+- [rattlevote](https://github.com/rattlevote/rattlevote) - Solana voting core with proved safety rules.
+
+### Science and engineering
+
+- [hognose](https://github.com/gersh/hognose) - Web browser under construction.
+- [bwa-rattle](https://github.com/xuzhougeng/bwa-rattle) - Reimplementation of `bwa mem` with byte-identical output.
+- [spacedepth](https://github.com/ReuHomi/spacedepth) - Space syntax analysis from DXF plans.
+- [swmm5-xsect-rattle](https://github.com/SWMMBobSWMM6/swmm5-xsect-rattle) - Cross-section routines from the EPA SWMM stormwater model.
+- [rattle-alu](https://github.com/innovisora-ai/rattle-alu) - 8-bit ALU compiled to Verilog with Google XLS.
+
+## AnTT and Formal Proofs
+
+_Projects that use AnTT directly: formal models, proof tools and bridges to other proof assistants._
+
+- [percolator-antt](https://github.com/aeyakovenko/percolator-antt) - Models and proofs for the Percolator perpetuals protocol.
+- [svm-antt](https://github.com/aeyakovenko/svm-antt) - Model of the Solana runtime and sBPF v3.
+- [rattle-lean](https://github.com/duckki/rattle-lean) - Rattle's semantics ported from AnTT to Lean.
+- [antt2lean](https://github.com/ANRGUSC/antt2lean) - Translates a fragment of AnTT to Lean 4.
+- [anttts](https://agent-wrap.github.io/anttts/) - Walkthrough of building a cubical proof checker for AnTT. ([Source](https://github.com/agent-wrap/anttts))
+- [rattle-go](https://github.com/NEXUS-desig/rattle-go) - Go reimplementation of the AnTT small kernel.
+- [AnTT Lemma Search](https://github.com/ozayyyy/AnTT-lemma-search) - Hoogle-style search over the standard library and Mathlib.
+- [rattle-roundtrip](https://github.com/yashjakhotiya/rattle-roundtrip) - Round-trip law for Rattle's parser spec.
+- [td-solver-rattle](https://github.com/ManuelLerchner/td-solver-rattle) - Verified top-down solver for abstract interpretation.
+- [btc-pq-antt](https://github.com/quantumkets385/btc-pq-antt) - Models of Bitcoin BIP-363 multi-key state binding.
+- [cargo-antt](https://github.com/GavinRay97/cargo-antt) - AnTT contracts for safe Rust, outside the Rattle toolchain.
+
+## Benchmarks
+
+_Independent measurements. Read their methodology before quoting numbers._
+
+- [rattle-coffee-bench](https://github.com/doxa-labs/rattle-coffee-bench) - Plan, data, scripts and results, including the ones where Rattle loses.
+- [rattle-bench (weklund)](https://github.com/weklund/rattle-bench) - Benchmarks plus an audit of the README's performance claims.
+- [rattle-bench (CS21B043)](https://github.com/CS21B043/rattle-bench) - Comparison with C, Rust and Java.
+- [RustVSRattle](https://github.com/NicolasChoukroun/RustVSRattle) - One maze solver, two compilers.
+- [rthb](https://github.com/hatoo/rthb) - HTTP server benchmark.
+- [rattle-hpl-osu](https://github.com/dingp/rattle-hpl-osu) - Distributed HPL and OSU MPI benchmarks on Slurm.
+
+## Community
+
+- [rattle-lang.org](https://rattle-lang.org/) - Community field guide and ecosystem index.
+- [rattle.wiki](https://rattle.wiki) - Community wiki.
+- [Open Rattle](https://openrattle.org) - Home of the most active community fork.
+- [maraca.dev](https://maraca.dev) - Package registry with a sandboxed proof verifier.
+- [rattle-cn](https://github.com/dappweb/rattle-cn) - Chinese-speaking community.
+
+## Related Lists
+
+- [awesome-rattle (linyiru)](https://github.com/linyiru/awesome-rattle) - Rattle and AnTT resources with a background reading section.
+- [awesome-rattle (rattlelang)](https://github.com/rattlelang/awesome-rattle) - Projects, libraries and tools with links to source.
+- [awesome-rattle (lahavi)](https://github.com/lahavi/awesome-rattle) - Guides, articles and tools.
+- [awesome-rattle-finance](https://github.com/henryzhangpku/awesome-rattle-finance) - Quantitative finance projects in Rattle.
+- [Awesome Rust](https://github.com/rust-unofficial/awesome-rust) - Rattle reads a Rust dialect, so many ideas carry over.
+- [Awesome Lean Programming](https://github.com/saviorand/awesome-lean-programming) - Lean 4 libraries, tools and learning resources.
+
+## Contributing
+
+Contributions are welcome. Read the [contribution guidelines](contributing.md) first, or [suggest a project](https://github.com/govard108/awesome-rattle/issues/new?template=suggest-a-project.yml) in an issue.
