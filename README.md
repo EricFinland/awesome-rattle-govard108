@@ -239,6 +239,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [hiss](https://github.com/mikamika06/hiss) - Cargo-like build tool.
 - [rules_rattle](https://github.com/TraceMachina/rules_rattle) - Bazel rules for Rattle projects.
 - [cargo-rattle](https://github.com/cB-Sigma/cargo-rattle) - Use verified Rattle libraries from Rust and Cargo.
+- [rattlebell](https://github.com/rattlebell/rattlebell) - Security-focused package manager and registry with the `bell` CLI. ([Registry](https://rattlebell.com))
 
 ### Verification and auditing
 
@@ -263,6 +264,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-stack tools](https://github.com/rattle-stack/tools) - Project generator, contract diff, proof-goal log reader and VS Code extension.
 - [rattle-specguard](https://github.com/DevModee/rattle-specguard) - Static, git-diff and mutation auditor for weakened contracts and proof escapes.
 - [definitely-proved](https://github.com/ndokutovich/definitely-proved) - External machine-checked contracts for unmodified Rust crates, in the style of DefinitelyTyped.
+- [PyRattle](https://github.com/vgmakeev/pyrattle) - Contracts on typed Python functions, proved with AnTT.
 
 ### Migration and interop
 
@@ -357,6 +359,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [form_urlencoded-rattle](https://github.com/jiayaoqijia/form_urlencoded-rattle) - Web form data, proved against the URL standard.
 - [httpdate-rattle](https://github.com/jiayaoqijia/httpdate-rattle) - HTTP header dates, proved against the calendar rules.
 - [rattle-web (hikashop-nicolas)](https://github.com/hikashop-nicolas/rattle-web) - Experimental HTTP/1.1, HTTP/2 and TLS 1.3 server with AnTT proofs of protocol behavior.
+- [hpack-rattle](https://github.com/jiayaoqijia/hpack-rattle) - HTTP/2 header compression ported from `loona-hpack`, proved against RFC 7541.
+- [rattle-tls (mikekelly)](https://github.com/mikekelly/rattle-tls) - Sans-IO TLS 1.3 client and server for one post-quantum profile, with proved AES-GCM and key schedule.
 
 ### Serialization and formats
 
@@ -391,6 +395,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-hyphenation](https://github.com/MaratLOTR/rattle-hyphenation) - Hyphenation in six languages, inspired by Pyphen.
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Korean text utilities, ported from es-hangul.
 - [rattle-bpe](https://github.com/liubf21/rattle-bpe) - Byte-level BPE tokenizer with a proved encode/decode roundtrip.
+- [unicode-segmentation-rattle](https://github.com/jiayaoqijia/unicode-segmentation-rattle) - Grapheme cluster, word and sentence boundaries, proved against Unicode 18.
 
 ### Cryptography
 
@@ -412,6 +417,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [chacha20-rattle](https://github.com/jiayaoqijia/chacha20-rattle) - ChaCha20 and XChaCha20, proved against RFC 8439.
 - [sidewinder](https://github.com/oddurs/sidewinder) - AVX2 ChaCha20.
 - [k256-rattle](https://github.com/jiayaoqijia/k256-rattle) - Keys, ECDSA, key recovery and ECDH on secp256k1, proved against SEC 1.
+- [p256-rattle](https://github.com/jiayaoqijia/p256-rattle) - ECDSA signature verification on P-256, proved against SEC 1.
 
 ### Compression and images
 
@@ -422,6 +428,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [coiltile](https://github.com/iluebbe/coiltile) - QR codes, proved to read back the encoded text.
 - [crc32fast-rattle](https://github.com/jiayaoqijia/crc32fast-rattle) - CRC-32 checksum ported from crc32fast, with proofs and an agent skill.
 - [rattle-image](https://github.com/Zulut30/rattle-image) - Image library and CLI with PNG and JPEG codecs, OCR, upscaling and proved kernels.
+- [snap-rattle](https://github.com/jiayaoqijia/snap-rattle) - Snappy compression, raw and framed, ported from the `snap` crate and proved against the format.
 
 ### Data structures
 
@@ -552,6 +559,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [certus](https://github.com/relationalproof/certus) - Browser runtime for AI agents.
 - [Kirchhoff](https://github.com/PLUGS-Alliance/Kirchhoff) - Circuit board designer for agents with proved design checks.
 - [rattle-agent](https://github.com/Zdgsd/rattle-agent) - Module-by-module port of the opencode agent.
+- [rattle-llm](https://github.com/liubf21/rattle-llm) - Qwen2.5 CPU inference engine with a proved GGUF parser and tokenizer.
 
 ### Finance and blockchain apps
 
