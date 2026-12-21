@@ -170,6 +170,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle tutorial (Chinese)](https://github.com/lispking/rattle-tutorial) - Online tutorial on the language and program verification.
 - [Rattle examples (Persian)](https://github.com/Beig-Rules/rattle-examples-fa) - Verified contract samples with Persian and English explanations.
 - [Rattle, deux langages (French)](https://github.com/valorisa/Rattle-Two-Languages) - Guide to both languages named Rattle, with runnable examples.
+- [rattle-famous-bugs](https://github.com/artempartos/rattle-famous-bugs) - Eleven famous bugs, such as Heartbleed and goto fail, that the prover refuses while their fixes prove.
 
 ### Playgrounds
 
@@ -220,6 +221,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [rattle-ast-grep](https://github.com/IVRZ-da/rattle-ast-grep) - Structural search and rewrite rules for ast-grep.
 - [SpecGuard](https://github.com/ozayyyy/SpecGuard) - Linter that catches vacuous and misleading contracts.
 - [tree-sitter-rattle (IVRZ-da)](https://github.com/IVRZ-da/tree-sitter-rattle) - Tree-sitter grammar for Rattle and embedded AnTT, with queries and Python bindings.
+- [proofline](https://github.com/Maokami/proofline) - Neovim language server linking functions and contracts to their AnTT specs and proofs.
 
 ## Tooling
 
@@ -258,6 +260,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-lens](https://github.com/MacHatter1/rattle-lens) - Map of functions, contracts, assumptions and proof dependencies.
 - [rattle-couplet](https://github.com/notrabbits/rattle-couplet) - Checks whether a contract pins down one result, with an AnTT proof or two verified results.
 - [rattle-stack tools](https://github.com/rattle-stack/tools) - Project generator, contract diff, proof-goal log reader and VS Code extension.
+- [rattle-specguard](https://github.com/DevModee/rattle-specguard) - Static, git-diff and mutation auditor for weakened contracts and proof escapes.
+- [definitely-proved](https://github.com/ndokutovich/definitely-proved) - External machine-checked contracts for unmodified Rust crates, in the style of DefinitelyTyped.
 
 ### Migration and interop
 
@@ -269,6 +273,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [typescript-rattle](https://github.com/Anveio/typescript-rattle) - Incremental TypeScript to Rattle migration on Bun.
 - [ts-prove](https://github.com/Anveio/ts-prove) - JSDoc contracts for existing TypeScript, turned into Rattle proofs.
 - [rattle-mir2c](https://github.com/cokeandrice/rattle-mir2c) - Translates Rattle MIR to C11 for small integer kernels.
+- [rattle-port](https://github.com/Zdgsd/rattle-port) - Scaffolds crates from npm packages and tracks porting progress per function.
 
 ### AI agents and skills
 
@@ -309,6 +314,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [rattle-wasm (mikamika06)](https://github.com/mikamika06/rattle-wasm) - WebAssembly backend for the compiler, demoed with a voxel game.
 - [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Runs a static x86-64 Linux executable in a browser tab.
 - [rattle-wasm (justbecauselabs)](https://github.com/justbecauselabs/rattle-wasm) - Rattle's path tracer running in the browser.
+- [rattle-wasm (RattleNative)](https://github.com/RattleNative/rattle-wasm) - WebAssembly backend and SDK built from MIR, with Cloudflare Workers examples.
 
 ### Community forks
 
@@ -404,6 +410,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [blake3-rattle](https://github.com/jiayaoqijia/blake3-rattle) - BLAKE3 hashing.
 - [chacha20-rattle](https://github.com/jiayaoqijia/chacha20-rattle) - ChaCha20 and XChaCha20, proved against RFC 8439.
 - [sidewinder](https://github.com/oddurs/sidewinder) - AVX2 ChaCha20.
+- [k256-rattle](https://github.com/jiayaoqijia/k256-rattle) - Keys, ECDSA, key recovery and ECDH on secp256k1, proved against SEC 1.
 
 ### Compression and images
 
@@ -413,6 +420,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [libultrahdr-rattle](https://github.com/Enter-tainer/libultrahdr-rattle) - Rewrite of Google's Ultra HDR gain-map JPEG library.
 - [coiltile](https://github.com/iluebbe/coiltile) - QR codes, proved to read back the encoded text.
 - [crc32fast-rattle](https://github.com/jiayaoqijia/crc32fast-rattle) - CRC-32 checksum ported from crc32fast, with proofs and an agent skill.
+- [rattle-image](https://github.com/Zulut30/rattle-image) - Image library and CLI with PNG and JPEG codecs, OCR, upscaling and proved kernels.
 
 ### Data structures
 
