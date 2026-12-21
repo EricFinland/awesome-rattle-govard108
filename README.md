@@ -125,6 +125,7 @@ _The official bootstrap takes hours and needs 32 GiB of RAM. These projects get 
 - [mise-rattle](https://github.com/joojscript/mise-rattle) - Plugin for the mise version manager.
 - [antt (npm)](https://github.com/zeroae/antt) - AnTT executable, language server, standard library and docs as an npm package.
 - [ever-guild/rattle](https://github.com/ever-guild/rattle) - Prebuilt compiler for x86-64 Linux with SHA-256 checksums and GitHub artifact attestations.
+- [rattle-nix](https://github.com/tomasz-feliksik/rattle-nix) - Locked Nix flake that builds the compiler from source through the upstream bootstrap.
 
 ### Containers and cloud
 
@@ -389,6 +390,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [byteorder-rattle](https://github.com/jiayaoqijia/byteorder-rattle) - Big-endian and little-endian numbers.
 - [leb128-rattle](https://github.com/jiayaoqijia/leb128-rattle) - Variable-length integers.
 - [rattle-mark](https://github.com/benelog/rattle-mark) - Library that renders CommonMark with GitHub's extensions through a single `render` function, proved to write only escaped text and tags from a list, and to end without a panic.
+- [postcard-rattle](https://github.com/jiayaoqijia/postcard-rattle) - Typed subset of postcard 1.2.0, proved to decode a field and keep the rest of the input.
+- [rmp-rattle](https://github.com/jiayaoqijia/rmp-rattle) - MessagePack headers, strings and binary data from rmp 0.8.15, proved to read back.
 
 ### Text and Unicode
 
@@ -428,6 +431,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [sidewinder](https://github.com/oddurs/sidewinder) - AVX2 ChaCha20.
 - [k256-rattle](https://github.com/jiayaoqijia/k256-rattle) - Keys, ECDSA, key recovery and ECDH on secp256k1, proved against SEC 1.
 - [p256-rattle](https://github.com/jiayaoqijia/p256-rattle) - ECDSA signature verification on P-256, proved against SEC 1.
+- [rattle-strict-der](https://github.com/borovikovd/rattle-strict-der) - Strict ASN.1 DER, ECDSA signature and Bitcoin BIP-66 encodings with AnTT proofs of canonical form.
 
 ### Compression and images
 
@@ -471,6 +475,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [fang (chalfel)](https://github.com/chalfel/fang) - PostgreSQL driver with SCRAM authentication and pipelining.
 - [rattle-postgres](https://github.com/jtrefry/rattle-postgres) - PostgreSQL client over TCP.
 - [rattle-db](https://github.com/rattle-tools/rattle-db) - SQL query builder and PostgreSQL wire codec.
+- [rattle-journal](https://github.com/papaonlegs/rattle-journal) - Durable append-only journal with CRC-32C framing, torn-tail recovery and atomic snapshots.
 
 ### Graphics, UI and physics
 
@@ -537,6 +542,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [HonkSec](https://github.com/blairbbell/HonkSec) - Homelab security toolkit, starting with a UniFi honeypot.
 - [WireWitness](https://github.com/nazeeh111/WireWitness) - FPGA failure detectors compiled from RTL.
 - [Rattlebuild](https://github.com/renaesop/rattlebuild) - JavaScript, TypeScript and CSS bundler in the style of esbuild, compiled to WebAssembly. ([Playground](https://renaesop.github.io/rattlebuild/))
+- [curdle](https://github.com/oddurs/curdle) - HTTP/1.1 and TLS 1.3 transfer client in the style of curl, proved panic-free. ([Docs](https://oddurs.github.io/curdle/))
+- [rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid) - Renders 23 Mermaid diagram types to SVG without a browser or Node.
 
 ### Servers and storage
 
