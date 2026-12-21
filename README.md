@@ -229,6 +229,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [rattle-mode](https://github.com/widefox/rattle-mode) - Emacs major mode for `.rt` files with AnTT highlighting inside contracts.
 - [antt-mode](https://github.com/widefox/antt-mode) - Emacs major mode for `.antt` files with a Unicode input method and Eglot support.
 - [rattle-lsp (IVRZ-da)](https://github.com/IVRZ-da/rattle-lsp) - Tree-sitter based language server for `.rt` files that needs no compiler or Bazel.
+- [ij-rattle](https://github.com/jonnyzzz/ij-rattle) - IntelliJ plugin with highlighting for `.rt` and `.antt` files and AnTT inside contracts.
 
 ## Tooling
 
@@ -432,6 +433,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [k256-rattle](https://github.com/jiayaoqijia/k256-rattle) - Keys, ECDSA, key recovery and ECDH on secp256k1, proved against SEC 1.
 - [p256-rattle](https://github.com/jiayaoqijia/p256-rattle) - ECDSA signature verification on P-256, proved against SEC 1.
 - [rattle-strict-der](https://github.com/borovikovd/rattle-strict-der) - Strict ASN.1 DER, ECDSA signature and Bitcoin BIP-66 encodings with AnTT proofs of canonical form.
+- [tiny-keccak-rattle](https://github.com/jiayaoqijia/tiny-keccak-rattle) - Keccak-256, SHA-3, SHAKE and KMAC from the tiny-keccak crate, proved against FIPS 202.
+- [x25519-dalek-rattle](https://github.com/jiayaoqijia/x25519-dalek-rattle) - X25519 key exchange with the x25519-dalek interface, proved against RFC 7748.
 
 ### Compression and images
 
@@ -457,6 +460,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-roaringbitmap](https://github.com/OnlyMyRailgun/rattle-roaringbitmap) - Roaring bitmaps with benchmarks against C and Rust.
 - [coilmend](https://github.com/iluebbe/coilmend) - Reed-Solomon error correction.
 - [Diamondback](https://github.com/MacHatter1/rattle-queue) - In-memory job queue that rejects late acknowledgements after a lease expires or a job changes hands.
+- [coilroute](https://github.com/iluebbe/coilroute) - Dijkstra shortest paths with proofs that each route exists and none is cheaper.
 
 ### Math and machine learning
 
@@ -560,6 +564,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ranotion](https://github.com/nwnuyhs/ranotion) - Notion-style notes app with a block editor, nested pages, full-text search and Markdown export.
 - [Exunique](https://github.com/quinneydavid/exunique) - HTTP/1.1 request checker proved to pass only requests with one reading, against smuggling.
 - [Finito](https://github.com/lordxmen2k/Finito-a-Rattle-Web-Server) - Static-file HTTP/1.1 server with benchmarks against nginx, Caddy and lighttpd.
+- [diamondback (haileyok)](https://github.com/haileyok/diamondback) - Atproto Personal Data Server with no C or database, proved memory safe down to machine code.
 
 ### Operating systems, emulators and compilers
 
@@ -574,6 +579,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-decomp](https://github.com/VoidingWarranties/rattle-decomp) - x86 to Rattle MIR decompiler.
 - [rattle-python](https://github.com/kadaliao/rattle-python) - Python interpreter and compiler to native code, both proved memory safe.
 - [ratvisor](https://github.com/conol-tony/ratvisor) - Minimal UEFI hypervisor with proofs against the x86 model, booting Ubuntu under QEMU/KVM.
+- [ts-rattle](https://github.com/pingdotgg/ts-rattle) - TypeScript 7 compiler and language server ported from ts-rust, checked against it on real projects.
 
 ### AI and agents
 
