@@ -225,6 +225,9 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [tree-sitter-rattle (IVRZ-da)](https://github.com/IVRZ-da/tree-sitter-rattle) - Tree-sitter grammar for Rattle and embedded AnTT, with queries and Python bindings.
 - [proofline](https://github.com/Maokami/proofline) - Neovim language server linking functions and contracts to their AnTT specs and proofs.
 - [Pitviper](https://github.com/mahamsultana/pitviper) - VS Code extension with symbol input, contract hovers and an AnTT goals panel.
+- [rattle-mode](https://github.com/widefox/rattle-mode) - Emacs major mode for `.rt` files with AnTT highlighting inside contracts.
+- [antt-mode](https://github.com/widefox/antt-mode) - Emacs major mode for `.antt` files with a Unicode input method and Eglot support.
+- [rattle-lsp (IVRZ-da)](https://github.com/IVRZ-da/rattle-lsp) - Tree-sitter based language server for `.rt` files that needs no compiler or Bazel.
 
 ## Tooling
 
@@ -282,6 +285,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-mir2c](https://github.com/cokeandrice/rattle-mir2c) - Translates Rattle MIR to C11 for small integer kernels.
 - [rattle-port](https://github.com/Zdgsd/rattle-port) - Scaffolds crates from npm packages and tracks porting progress per function.
 - [Maracas](https://github.com/mysticriverx/maracas) - Ports C to Rattle and gates agent changes on proofs and fuzzing against the original.
+- [rattle-migrate](https://github.com/omnet-systems/rattle-migrate) - Translates C functions or projects into the Rust dialect, with a review report and an agent skill.
 
 ### AI agents and skills
 
@@ -435,6 +439,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [crc32fast-rattle](https://github.com/jiayaoqijia/crc32fast-rattle) - CRC-32 checksum ported from crc32fast, with proofs and an agent skill.
 - [rattle-image](https://github.com/Zulut30/rattle-image) - Image library and CLI with PNG and JPEG codecs, OCR, upscaling and proved kernels.
 - [snap-rattle](https://github.com/jiayaoqijia/snap-rattle) - Snappy compression, raw and framed, ported from the `snap` crate and proved against the format.
+- [rattle-tar](https://github.com/papaonlegs/rattle-tar) - Ustar reader with GNU and PAX long names, proved total and panic-free.
+- [rattle-gzip](https://github.com/papaonlegs/rattle-gzip) - Gzip framing and CRC-32 around the official verified inflate, proved total and panic-free.
 
 ### Data structures
 
@@ -515,6 +521,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [evenstep](https://github.com/ngomes82/evenstep) - Deterministic 2D physics engine for simulation experiments.
 - [rattle-files](https://github.com/malazooads-blip/rattle-files) - Linux file manager and media viewer with GTK 3 and GStreamer.
 - [termpire-rattle](https://github.com/KakiGit/termpire-rattle) - Auto-playing bullet-heaven game in the terminal.
+- [unbeatable](https://github.com/UnknownHacker1/unbeatable) - Four-in-a-row player proved at the x86 level to win every game ([play online](https://unknownhacker1.github.io/unbeatable/)).
 
 ### Developer tools
 
@@ -545,6 +552,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rapaste](https://github.com/nwnuyhs/rapaste) - Pastebin and URL shortener with read-once pastes, expiry and a curl API.
 - [ranotion](https://github.com/nwnuyhs/ranotion) - Notion-style notes app with a block editor, nested pages, full-text search and Markdown export.
 - [Exunique](https://github.com/quinneydavid/exunique) - HTTP/1.1 request checker proved to pass only requests with one reading, against smuggling.
+- [Finito](https://github.com/lordxmen2k/Finito-a-Rattle-Web-Server) - Static-file HTTP/1.1 server with benchmarks against nginx, Caddy and lighttpd.
 
 ### Operating systems, emulators and compilers
 
@@ -570,6 +578,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Kirchhoff](https://github.com/PLUGS-Alliance/Kirchhoff) - Circuit board designer for agents with proved design checks.
 - [rattle-agent](https://github.com/Zdgsd/rattle-agent) - Module-by-module port of the opencode agent.
 - [rattle-llm](https://github.com/liubf21/rattle-llm) - Qwen2.5 CPU inference engine with a proved GGUF parser and tokenizer.
+- [Vespr](https://github.com/braininahat/vespr) - GPT-2 inference proved end to end, sped up by agents under a proof gate.
 
 ### Finance and blockchain apps
 
