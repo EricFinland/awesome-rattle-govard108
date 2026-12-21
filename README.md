@@ -511,6 +511,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-short](https://github.com/lee-lou2/rattle-short) - URL shortener backed by PostgreSQL.
 - [rattle-ledger](https://github.com/aahmed-se/rattle-ledger) - BookKeeper-inspired replicated ledger with quorum proofs.
 - [rablog](https://github.com/nwnuyhs/rablog) - Static blog generator with RSS and sitemaps.
+- [rapaste](https://github.com/nwnuyhs/rapaste) - Pastebin and URL shortener with read-once pastes, expiry and a curl API.
 
 ### Operating systems, emulators and compilers
 
