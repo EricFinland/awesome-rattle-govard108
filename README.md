@@ -192,6 +192,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Don't read the code, prove it](https://vanja.io/anthropic-rattle/) - Overview of what Rattle changes about code review.
 - [Rattle vs Rust](https://hackernoon.com/rattle-vs-rust-anthropics-new-programming-language-proves-code-correct-down-to-the-x86-bytes) - Comparison for Rust developers.
 - [The sacred object in mathematics](https://theconversation.com/the-sacred-object-in-mathematics-the-riemann-hypothesis-ai-and-a-proof-no-human-can-read-297276) - Background on the AnTT proof of the Generalized Riemann Hypothesis.
+- [Rattle in Peace](https://github.com/scadastrangelove/rattle-in-peace) - Experiments on where contracts come from, with a bench of five real Rust bugs.
 
 ### News coverage
 
@@ -223,6 +224,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [SpecGuard](https://github.com/ozayyyy/SpecGuard) - Linter that catches vacuous and misleading contracts.
 - [tree-sitter-rattle (IVRZ-da)](https://github.com/IVRZ-da/tree-sitter-rattle) - Tree-sitter grammar for Rattle and embedded AnTT, with queries and Python bindings.
 - [proofline](https://github.com/Maokami/proofline) - Neovim language server linking functions and contracts to their AnTT specs and proofs.
+- [Pitviper](https://github.com/mahamsultana/pitviper) - VS Code extension with symbol input, contract hovers and an AnTT goals panel.
 
 ## Tooling
 
@@ -265,6 +267,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-specguard](https://github.com/DevModee/rattle-specguard) - Static, git-diff and mutation auditor for weakened contracts and proof escapes.
 - [definitely-proved](https://github.com/ndokutovich/definitely-proved) - External machine-checked contracts for unmodified Rust crates, in the style of DefinitelyTyped.
 - [PyRattle](https://github.com/vgmakeev/pyrattle) - Contracts on typed Python functions, proved with AnTT.
+- [rattle-cover](https://github.com/shbhmrzd/rattle-cover) - Finds fields a contract change stopped promising to preserve, with a GitHub Action.
+- [RattleFuzz](https://github.com/iam-dev/rattle-fuzz) - Property and stateful invariant fuzzing with shrinking and failure replay.
 
 ### Migration and interop
 
@@ -397,6 +401,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Korean text utilities, ported from es-hangul.
 - [rattle-bpe](https://github.com/liubf21/rattle-bpe) - Byte-level BPE tokenizer with a proved encode/decode roundtrip.
 - [unicode-segmentation-rattle](https://github.com/jiayaoqijia/unicode-segmentation-rattle) - Grapheme cluster, word and sentence boundaries, proved against Unicode 18.
+- [rattle-utf8](https://github.com/maxjski/rattle-utf8) - AVX2 UTF-8 validator with AnTT proofs for the function and its assembly.
 
 ### Cryptography
 
@@ -480,6 +485,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-mm](https://github.com/bruce3401/rattle-mm) - Market-making research kernels.
 - [wisp-rattle](https://github.com/usewisp/wisp-rattle) - Dependency-free Groth16 prover for Solana privacy.
 - [Rattle-Solana-Client](https://github.com/RattleSolana/Rattle-Solana-Client) - Solana client library.
+- [vow](https://github.com/NotFully/vow) - Proves promises such as "refund at most what was paid" for every history of commands.
 
 ### Library collections
 
@@ -523,6 +529,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [verifconf](https://github.com/AVALON-NETWORK/verifconf) - Checker for `sshd_config` and `sudoers` with a proved-total parser.
 - [HonkSec](https://github.com/blairbbell/HonkSec) - Homelab security toolkit, starting with a UniFi honeypot.
 - [WireWitness](https://github.com/nazeeh111/WireWitness) - FPGA failure detectors compiled from RTL.
+- [Rattlebuild](https://github.com/renaesop/rattlebuild) - JavaScript, TypeScript and CSS bundler in the style of esbuild, compiled to WebAssembly. ([Playground](https://renaesop.github.io/rattlebuild/))
 
 ### Servers and storage
 
@@ -537,6 +544,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rablog](https://github.com/nwnuyhs/rablog) - Static blog generator with RSS and sitemaps.
 - [rapaste](https://github.com/nwnuyhs/rapaste) - Pastebin and URL shortener with read-once pastes, expiry and a curl API.
 - [ranotion](https://github.com/nwnuyhs/ranotion) - Notion-style notes app with a block editor, nested pages, full-text search and Markdown export.
+- [Exunique](https://github.com/quinneydavid/exunique) - HTTP/1.1 request checker proved to pass only requests with one reading, against smuggling.
 
 ### Operating systems, emulators and compilers
 
@@ -550,6 +558,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [bend2rattle](https://github.com/audreyt/bend2rattle) - Bend 2 to Rattle and AnTT translator with replayable certificates.
 - [rattle-decomp](https://github.com/VoidingWarranties/rattle-decomp) - x86 to Rattle MIR decompiler.
 - [rattle-python](https://github.com/kadaliao/rattle-python) - Python interpreter and compiler to native code, both proved memory safe.
+- [ratvisor](https://github.com/conol-tony/ratvisor) - Minimal UEFI hypervisor with proofs against the x86 model, booting Ubuntu under QEMU/KVM.
 
 ### AI and agents
 
