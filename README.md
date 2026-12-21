@@ -219,6 +219,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [sublime-rattle](https://github.com/aahmed-se/sublime-rattle) - Syntax highlighting for Sublime Text.
 - [rattle-ast-grep](https://github.com/IVRZ-da/rattle-ast-grep) - Structural search and rewrite rules for ast-grep.
 - [SpecGuard](https://github.com/ozayyyy/SpecGuard) - Linter that catches vacuous and misleading contracts.
+- [tree-sitter-rattle (IVRZ-da)](https://github.com/IVRZ-da/tree-sitter-rattle) - Tree-sitter grammar for Rattle and embedded AnTT, with queries and Python bindings.
 
 ## Tooling
 
@@ -255,6 +256,8 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-mutate](https://github.com/MacHatter1/rattle-mutate) - Mutation testing: shows which edits slip past the verifier.
 - [rattle-diff](https://github.com/MacHatter1/rattle-diff) - Reviews contract changes in a pull request.
 - [rattle-lens](https://github.com/MacHatter1/rattle-lens) - Map of functions, contracts, assumptions and proof dependencies.
+- [rattle-couplet](https://github.com/notrabbits/rattle-couplet) - Checks whether a contract pins down one result, with an AnTT proof or two verified results.
+- [rattle-stack tools](https://github.com/rattle-stack/tools) - Project generator, contract diff, proof-goal log reader and VS Code extension.
 
 ### Migration and interop
 
@@ -346,6 +349,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [percent-encoding-rattle](https://github.com/jiayaoqijia/percent-encoding-rattle) - URL percent-encoding, proved for every input.
 - [form_urlencoded-rattle](https://github.com/jiayaoqijia/form_urlencoded-rattle) - Web form data, proved against the URL standard.
 - [httpdate-rattle](https://github.com/jiayaoqijia/httpdate-rattle) - HTTP header dates, proved against the calendar rules.
+- [rattle-web (hikashop-nicolas)](https://github.com/hikashop-nicolas/rattle-web) - Experimental HTTP/1.1, HTTP/2 and TLS 1.3 server with AnTT proofs of protocol behavior.
 
 ### Serialization and formats
 
@@ -379,6 +383,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rtik](https://github.com/Constantine3/rtik) - Tiktoken tokenizer with Python bindings.
 - [rattle-hyphenation](https://github.com/MaratLOTR/rattle-hyphenation) - Hyphenation in six languages, inspired by Pyphen.
 - [rattle-hangul](https://github.com/kmsk99/rattle-hangul) - Korean text utilities, ported from es-hangul.
+- [rattle-bpe](https://github.com/liubf21/rattle-bpe) - Byte-level BPE tokenizer with a proved encode/decode roundtrip.
 
 ### Cryptography
 
@@ -407,6 +412,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [qoi](https://github.com/ThomasParas/qoi) - Encoder and decoder for the QOI image format, proved against a formal spec.
 - [libultrahdr-rattle](https://github.com/Enter-tainer/libultrahdr-rattle) - Rewrite of Google's Ultra HDR gain-map JPEG library.
 - [coiltile](https://github.com/iluebbe/coiltile) - QR codes, proved to read back the encoded text.
+- [crc32fast-rattle](https://github.com/jiayaoqijia/crc32fast-rattle) - CRC-32 checksum ported from crc32fast, with proofs and an agent skill.
 
 ### Data structures
 
@@ -525,6 +531,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [TsRT](https://github.com/mejiasd3v/TsRT) - Experimental compiler for a subset of TypeScript.
 - [bend2rattle](https://github.com/audreyt/bend2rattle) - Bend 2 to Rattle and AnTT translator with replayable certificates.
 - [rattle-decomp](https://github.com/VoidingWarranties/rattle-decomp) - x86 to Rattle MIR decompiler.
+- [rattle-python](https://github.com/kadaliao/rattle-python) - Python interpreter and compiler to native code, both proved memory safe.
 
 ### AI and agents
 
@@ -583,6 +590,7 @@ _Independent measurements. Read their methodology before quoting numbers._
 - [RustVSRattle](https://github.com/NicolasChoukroun/RustVSRattle) - One maze solver, two compilers.
 - [rthb](https://github.com/hatoo/rthb) - HTTP server benchmark.
 - [rattle-hpl-osu](https://github.com/dingp/rattle-hpl-osu) - Distributed HPL and OSU MPI benchmarks on Slurm.
+- [rattlebench](https://github.com/rattle-stack/rattlebench) - Offline benchmark of coding agents on contract implementation, review and proof repair.
 
 ## Community
 
