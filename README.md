@@ -468,6 +468,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [Diamondback](https://github.com/MacHatter1/rattle-queue) - In-memory job queue that rejects late acknowledgements after a lease expires or a job changes hands.
 - [coilroute](https://github.com/iluebbe/coilroute) - Dijkstra shortest paths with proofs that each route exists and none is cheaper.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with CSV, Arrow and Parquet I/O, lazy queries, joins and partial AnTT proofs.
+- [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on reusable CPU workers with ordered pipelines, reductions, search, stable sorting and partial AnTT proofs.
 
 ### Math and machine learning
 
