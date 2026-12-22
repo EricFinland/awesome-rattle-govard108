@@ -252,6 +252,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [cargo-rattle](https://github.com/cB-Sigma/cargo-rattle) - Use verified Rattle libraries from Rust and Cargo.
 - [rattlebell](https://github.com/rattlebell/rattlebell) - Security-focused package manager and registry with the `bell` CLI. ([Registry](https://rattlebell.com))
 - [Rattlery](https://rattlery.dev) - Package hub with a public log of signed uploads, proof re-checks of each version and the rtly client.
+- [rattle-registry](https://github.com/papaonlegs/rattle-registry) - Unofficial Bazel module registry that resolves libraries by version and checks hashes and sources. ([Registry](https://rattle.onle.gs))
 
 ### Verification and auditing
 
