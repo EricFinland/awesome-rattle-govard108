@@ -182,6 +182,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [rattle-playground (huseyinasan)](https://github.com/huseyinasan/rattle-playground) - Five guided experiments on specifications and counterexamples.
 - [rattle-tab](https://github.com/yacinealloul/rattle-tab) - AnTT compiled to WebAssembly: paste a proof and your browser checks it.
 - [rattlelab](https://github.com/vaibhavmule/rattlelab) - Interactive lab comparing tests with proofs.
+- [rattle-arcade](https://github.com/MacHatter1/rattle-arcade) - Ten browser puzzles about bugs that a contract still allows. ([Play online](https://machatter1.github.io/rattle-arcade/))
 
 ### Articles
 
@@ -383,6 +384,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-h2 (by77er)](https://github.com/by77er/rattle-h2) - HTTP/2 and HPACK server and client with AnTT proofs of protocol limits.
 - [rattle-grpc](https://github.com/by77er/rattle-grpc) - Protocol Buffers and gRPC server and client with code generation and AnTT proofs.
 - [sfv-rattle](https://github.com/jiayaoqijia/sfv-rattle) - Structured Field Values for HTTP, parsed and serialized, proved against RFC 9651.
+- [rattle-http](https://github.com/omnet-systems/rattle-http) - HTTP/1.1 framework with a router, JSON and static files, and a request parser proved panic-free.
 
 ### Serialization and formats
 
@@ -482,6 +484,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [roarproof](https://github.com/jpg/roarproof) - Roaring bitmaps with proved set operations, SIMD loops and file format.
 - [BPlusTreeRattle](https://github.com/KentBeck/BPlusTreeRattle) - B+ tree map with proved lookup, insertion, removal and range iteration.
 - [rattle-iter](https://github.com/telotonet/rattle-iter) - Map, filter, fold and other slice algorithms with contracts that state results as lists.
+- [rattle-ds](https://github.com/omnet-systems/rattle-ds) - Data structures and algorithms for graphs, text and ranges, proved correct and total without preconditions.
+- [hdrhistogram-rattle](https://github.com/jiayaoqijia/hdrhistogram-rattle) - High dynamic range histograms for latency percentiles, with proved buckets and quantiles.
 
 ### Math and machine learning
 
@@ -520,6 +524,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [clasp](https://github.com/clasp-rt/clasp) - Zero-dependency argument parser.
 - [ratterm](https://github.com/KakiGit/ratterm) - Terminal I/O in the style of crossterm.
 - [rattle-args](https://github.com/by77er/rattle-args) - Derive-based argument parser in the style of clap, proved to accept exactly its grammar.
+- [rattle-process](https://github.com/papaonlegs/rattle-process) - Starts child processes through `posix_spawn`, with pipes, process groups, signals and deadlines.
 
 ### Finance and blockchain
 
@@ -576,6 +581,8 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Rattlebuild](https://github.com/renaesop/rattlebuild) - JavaScript, TypeScript and CSS bundler in the style of esbuild, compiled to WebAssembly. ([Playground](https://renaesop.github.io/rattlebuild/))
 - [curdle](https://github.com/oddurs/curdle) - HTTP/1.1 and TLS 1.3 transfer client in the style of curl, proved panic-free. ([Docs](https://oddurs.github.io/curdle/))
 - [rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid) - Renders 23 Mermaid diagram types to SVG without a browser or Node.
+- [stateright-rattle](https://github.com/electronjoe/stateright-rattle) - Model checker for distributed systems, ported from Stateright, with a proved kernel that rechecks verdicts.
+- [lastcopy](https://github.com/moelsaka01/lastcopy) - Moves duplicate files to quarantine by a plan proved to keep one copy of each.
 
 ### Servers and storage
 
@@ -646,6 +653,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [swmm5-xsect-rattle](https://github.com/SWMMBobSWMM6/swmm5-xsect-rattle) - Cross-section routines from the EPA SWMM stormwater model.
 - [rattle-alu](https://github.com/innovisora-ai/rattle-alu) - 8-bit ALU compiled to Verilog with Google XLS.
 - [aero-verified](https://github.com/alex-janjic/aero-verified) - FAA pilot currency, flight, duty and rest rules, proved to match their formal spec.
+- [ros2_rattle](https://github.com/melnykai/ros2_rattle) - ROS 2 topic, service and action nodes that call the C client library through shims, unproved.
 
 ## AnTT and Formal Proofs
 
