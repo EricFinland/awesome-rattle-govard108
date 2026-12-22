@@ -382,6 +382,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-tls (mikekelly)](https://github.com/mikekelly/rattle-tls) - Sans-IO TLS 1.3 client and server for one post-quantum profile, with proved AES-GCM and key schedule.
 - [rattle-h2 (by77er)](https://github.com/by77er/rattle-h2) - HTTP/2 and HPACK server and client with AnTT proofs of protocol limits.
 - [rattle-grpc](https://github.com/by77er/rattle-grpc) - Protocol Buffers and gRPC server and client with code generation and AnTT proofs.
+- [sfv-rattle](https://github.com/jiayaoqijia/sfv-rattle) - Structured Field Values for HTTP, parsed and serialized, proved against RFC 9651.
 
 ### Serialization and formats
 
@@ -462,6 +463,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [snap-rattle](https://github.com/jiayaoqijia/snap-rattle) - Snappy compression, raw and framed, ported from the `snap` crate and proved against the format.
 - [rattle-tar](https://github.com/papaonlegs/rattle-tar) - Ustar reader with GNU and PAX long names, proved total and panic-free.
 - [rattle-gzip](https://github.com/papaonlegs/rattle-gzip) - Gzip framing and CRC-32 around the official verified inflate, proved total and panic-free.
+- [crc-rattle](https://github.com/jiayaoqijia/crc-rattle) - Every CRC up to 128 bits, with 113 catalog algorithms, proved from polynomial division.
 
 ### Data structures
 
@@ -479,6 +481,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on reusable CPU workers with ordered pipelines, reductions, search, stable sorting and partial AnTT proofs.
 - [roarproof](https://github.com/jpg/roarproof) - Roaring bitmaps with proved set operations, SIMD loops and file format.
 - [BPlusTreeRattle](https://github.com/KentBeck/BPlusTreeRattle) - B+ tree map with proved lookup, insertion, removal and range iteration.
+- [rattle-iter](https://github.com/telotonet/rattle-iter) - Map, filter, fold and other slice algorithms with contracts that state results as lists.
 
 ### Math and machine learning
 
@@ -490,6 +493,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [verified-trajectories](https://github.com/allwinlucious/verified-trajectories) - Motion trajectory generation, with math in Lean and code in Rattle.
 - [rattleR](https://github.com/oryxonchain/rattleR) - Selected R operations, tested against GNU R.
 - [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, forests, k-means and pipelines; holdout splits are proved.
+- [rattle-geo](https://github.com/mraad/rattle-geo) - OGC spatial predicates and geometry repair, proved panic-free and compared with GEOS.
 
 ### Databases
 
@@ -618,6 +622,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-agent](https://github.com/Zdgsd/rattle-agent) - Module-by-module port of the opencode agent.
 - [rattle-llm](https://github.com/liubf21/rattle-llm) - Qwen2.5 CPU inference engine with a proved GGUF parser and tokenizer.
 - [Vespr](https://github.com/braininahat/vespr) - GPT-2 inference proved end to end, sped up by agents under a proof gate.
+- [strictpatch](https://github.com/Moha-df/strictpatch) - Applies SEARCH/REPLACE file edits only on one exact match, with a proved matching engine.
 
 ### Finance and blockchain apps
 
@@ -640,6 +645,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [spacedepth](https://github.com/ReuHomi/spacedepth) - Space syntax analysis from DXF plans.
 - [swmm5-xsect-rattle](https://github.com/SWMMBobSWMM6/swmm5-xsect-rattle) - Cross-section routines from the EPA SWMM stormwater model.
 - [rattle-alu](https://github.com/innovisora-ai/rattle-alu) - 8-bit ALU compiled to Verilog with Google XLS.
+- [aero-verified](https://github.com/alex-janjic/aero-verified) - FAA pilot currency, flight, duty and rest rules, proved to match their formal spec.
 
 ## AnTT and Formal Proofs
 
@@ -658,6 +664,8 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [cargo-antt](https://github.com/GavinRay97/cargo-antt) - AnTT contracts for safe Rust, outside the Rattle toolchain.
 - [rattle-lemmas](https://github.com/BackendCat/rattle-lemmas) - Searchable index, CLI and MCP server for reusing proved AnTT helper lemmas.
 - [connect-four-proof](https://github.com/raid-teyar/connect-four-proof) - Connect Four solver with a proof that its answer for the 7×6 board is right.
+- [signal-rattle](https://github.com/KotalaKishanReddy/signal-rattle) - Symbolic security proof of the Signal protocol with PQXDH and the Triple Ratchet.
+- [smithy-antt](https://github.com/zeroae/smithy-antt) - Compiles AWS Smithy API models into checked AnTT libraries.
 
 ## Benchmarks
 
