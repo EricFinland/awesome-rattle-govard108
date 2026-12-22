@@ -386,6 +386,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-grpc](https://github.com/by77er/rattle-grpc) - Protocol Buffers and gRPC server and client with code generation and AnTT proofs.
 - [sfv-rattle](https://github.com/jiayaoqijia/sfv-rattle) - Structured Field Values for HTTP, parsed and serialized, proved against RFC 9651.
 - [rattle-http](https://github.com/omnet-systems/rattle-http) - HTTP/1.1 framework with a router, JSON and static files, and a request parser proved panic-free.
+- [rattle-mcp](https://github.com/papaonlegs/rattle-mcp) - Model Context Protocol server core with stdio and HTTP transport rules, proved total and panic-free.
+- [rattle-mqtt](https://github.com/dmattp/rattle-mqtt) - MQTT 3.1.1 client over TCP, tested against Mosquitto.
 
 ### Serialization and formats
 
@@ -410,6 +412,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [RattleJSON](https://github.com/Layfate/RattleJSON) - JSON library and CLI with streaming, lossless numbers, JSON Patch and a proved kernel.
 - [ratjson](https://github.com/ay27/ratjson) - RFC 8259 JSON parser with proved grammar, JSON Pointer, diff and C bindings.
 - [rattle-toml](https://github.com/papaonlegs/rattle-toml) - TOML 1.0 parser with typed getters, proved total and panic-free and tested against toml-test.
+- [rattle-time](https://github.com/papaonlegs/rattle-time) - UTC dates, epoch conversion and strict RFC 3339 parsing, proved total and panic-free.
+- [fdt-rattle](https://github.com/jiayaoqijia/fdt-rattle) - Flattened device tree reader, proved to return exactly the nodes and properties in the specification.
 
 ### Text and Unicode
 
@@ -499,6 +503,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattleR](https://github.com/oryxonchain/rattleR) - Selected R operations, tested against GNU R.
 - [rattle-machine-learning](https://github.com/alexvresearch/rattle-machine-learning) - Classical machine learning with linear models, trees, forests, k-means and pipelines; holdout splits are proved.
 - [rattle-geo](https://github.com/mraad/rattle-geo) - OGC spatial predicates and geometry repair, proved panic-free and compared with GEOS.
+- [biginteger-rattle](https://github.com/mmurshed/biginteger-rattle) - Port of the BigMath big-integer library with proved limb, multiplication and division routines.
 
 ### Databases
 
@@ -601,6 +606,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [Exunique](https://github.com/quinneydavid/exunique) - HTTP/1.1 request checker proved to pass only requests with one reading, against smuggling.
 - [Finito](https://github.com/lordxmen2k/Finito-a-Rattle-Web-Server) - Static-file HTTP/1.1 server with benchmarks against nginx, Caddy and lighttpd.
 - [diamondback (haileyok)](https://github.com/haileyok/diamondback) - Atproto Personal Data Server with no C or database, proved memory safe down to machine code.
+- [rattle-cat](https://github.com/mikekelly/rattle-cat) - Test ACME certificate authority and client over post-quantum TLS 1.3, with a proved lifecycle model.
 
 ### Operating systems, emulators and compilers
 
@@ -645,6 +651,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [coldrattle](https://github.com/augustesirois/coldrattle) - Quantum-safe Solana vault.
 - [rattlevote](https://github.com/rattlevote/rattlevote) - Solana voting core with proved safety rules.
 - [fluxd-rattle](https://github.com/Sikbik/fluxd-rattle) - Flux archive node that verifies every block and serves JSON-RPC.
+- [eth-cl-rattle](https://github.com/jiayaoqijia/eth-cl-rattle) - Ethereum consensus core proved never to panic, tested on the official consensus tests.
 
 ### Science and engineering
 
@@ -675,6 +682,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [connect-four-proof](https://github.com/raid-teyar/connect-four-proof) - Connect Four solver with a proof that its answer for the 7×6 board is right.
 - [signal-rattle](https://github.com/KotalaKishanReddy/signal-rattle) - Symbolic security proof of the Signal protocol with PQXDH and the Triple Ratchet.
 - [smithy-antt](https://github.com/zeroae/smithy-antt) - Compiles AWS Smithy API models into checked AnTT libraries.
+- [antt-distributed](https://github.com/zeroae/antt-distributed) - Distributed systems theory without axioms: linearizability, clocks, CRDTs and the CAP theorem.
 
 ## Benchmarks
 
