@@ -230,6 +230,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [antt-mode](https://github.com/widefox/antt-mode) - Emacs major mode for `.antt` files with a Unicode input method and Eglot support.
 - [rattle-lsp (IVRZ-da)](https://github.com/IVRZ-da/rattle-lsp) - Tree-sitter based language server for `.rt` files that needs no compiler or Bazel.
 - [ij-rattle](https://github.com/jonnyzzz/ij-rattle) - IntelliJ plugin with highlighting for `.rt` and `.antt` files and AnTT inside contracts.
+- [highlightjs-rattle](https://github.com/rattle-school/highlightjs-rattle) - Highlight.js grammars for `.rt` and `.antt` files, with AnTT colored inside contracts.
 
 ## Tooling
 
@@ -274,6 +275,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [PyRattle](https://github.com/vgmakeev/pyrattle) - Contracts on typed Python functions, proved with AnTT.
 - [rattle-cover](https://github.com/shbhmrzd/rattle-cover) - Finds fields a contract change stopped promising to preserve, with a GitHub Action.
 - [RattleFuzz](https://github.com/iam-dev/rattle-fuzz) - Property and stateful invariant fuzzing with shrinking and failure replay.
+- [rattlec (ANRGUSC)](https://github.com/ANRGUSC/rattlec) - Preview compiler for a language subset with runtime contract guards and parallel official proof builds.
 
 ### Migration and interop
 
@@ -372,6 +374,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-web (hikashop-nicolas)](https://github.com/hikashop-nicolas/rattle-web) - Experimental HTTP/1.1, HTTP/2 and TLS 1.3 server with AnTT proofs of protocol behavior.
 - [hpack-rattle](https://github.com/jiayaoqijia/hpack-rattle) - HTTP/2 header compression ported from `loona-hpack`, proved against RFC 7541.
 - [rattle-tls (mikekelly)](https://github.com/mikekelly/rattle-tls) - Sans-IO TLS 1.3 client and server for one post-quantum profile, with proved AES-GCM and key schedule.
+- [rattle-h2 (by77er)](https://github.com/by77er/rattle-h2) - HTTP/2 and HPACK server and client with AnTT proofs of protocol limits.
+- [rattle-grpc](https://github.com/by77er/rattle-grpc) - Protocol Buffers and gRPC server and client with code generation and AnTT proofs.
 
 ### Serialization and formats
 
@@ -393,6 +397,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-mark](https://github.com/benelog/rattle-mark) - Library that renders CommonMark with GitHub's extensions through a single `render` function, proved to write only escaped text and tags from a list, and to end without a panic.
 - [postcard-rattle](https://github.com/jiayaoqijia/postcard-rattle) - Typed subset of postcard 1.2.0, proved to decode a field and keep the rest of the input.
 - [rmp-rattle](https://github.com/jiayaoqijia/rmp-rattle) - MessagePack headers, strings and binary data from rmp 0.8.15, proved to read back.
+- [RattleJSON](https://github.com/Layfate/RattleJSON) - JSON library and CLI with streaming, lossless numbers, JSON Patch and a proved kernel.
+- [ratjson](https://github.com/ay27/ratjson) - RFC 8259 JSON parser with proved grammar, JSON Pointer, diff and C bindings.
 
 ### Text and Unicode
 
@@ -607,6 +613,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [leanVM-rattle](https://github.com/jiayaoqijia/leanVM-rattle) - Ethereum's post-quantum zkVM.
 - [coldrattle](https://github.com/augustesirois/coldrattle) - Quantum-safe Solana vault.
 - [rattlevote](https://github.com/rattlevote/rattlevote) - Solana voting core with proved safety rules.
+- [fluxd-rattle](https://github.com/Sikbik/fluxd-rattle) - Flux archive node that verifies every block and serves JSON-RPC.
 
 ### Science and engineering
 
@@ -631,6 +638,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [td-solver-rattle](https://github.com/ManuelLerchner/td-solver-rattle) - Verified top-down solver for abstract interpretation.
 - [btc-pq-antt](https://github.com/quantumkets385/btc-pq-antt) - Models of Bitcoin BIP-363 multi-key state binding.
 - [cargo-antt](https://github.com/GavinRay97/cargo-antt) - AnTT contracts for safe Rust, outside the Rattle toolchain.
+- [rattle-lemmas](https://github.com/BackendCat/rattle-lemmas) - Searchable index, CLI and MCP server for reusing proved AnTT helper lemmas.
 
 ## Benchmarks
 
