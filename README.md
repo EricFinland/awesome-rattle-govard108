@@ -158,6 +158,7 @@ _Community-written books, courses and articles. Rattle has no official tutorial 
 - [Rattle for Rustaceans](https://github.com/dagoonline/rattle-for-rustaceans) - Course for developers who already know Rust.
 - [Rattle In-Depth](https://github.com/krpraveen0/rattle-in-depth-course) - Course on the compiler, AnTT proofs and x86 refinement.
 - [Learning Rust and Rattle](https://github.com/kmmuntasir/learning-rust-and-rattle) - Phone-friendly course that teaches both languages side by side.
+- [Rattlify](https://github.com/HiradEmami/rattlify) - Browser course with 65 lessons, puzzles, a game and cheat sheets in 11 languages. ([Site](https://hirademami.github.io/rattlify/))
 
 ### Tutorials and examples
 
@@ -231,6 +232,7 @@ _Syntax highlighting, language servers and grammars. None of these are official,
 - [rattle-lsp (IVRZ-da)](https://github.com/IVRZ-da/rattle-lsp) - Tree-sitter based language server for `.rt` files that needs no compiler or Bazel.
 - [ij-rattle](https://github.com/jonnyzzz/ij-rattle) - IntelliJ plugin with highlighting for `.rt` and `.antt` files and AnTT inside contracts.
 - [highlightjs-rattle](https://github.com/rattle-school/highlightjs-rattle) - Highlight.js grammars for `.rt` and `.antt` files, with AnTT colored inside contracts.
+- [monaco-rattle](https://github.com/rattle-school/monaco-rattle) - Highlighting of `.rt` and `.antt` files for the Monaco editor, with AnTT colored inside contracts.
 
 ## Tooling
 
@@ -403,6 +405,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rmp-rattle](https://github.com/jiayaoqijia/rmp-rattle) - MessagePack headers, strings and binary data from rmp 0.8.15, proved to read back.
 - [RattleJSON](https://github.com/Layfate/RattleJSON) - JSON library and CLI with streaming, lossless numbers, JSON Patch and a proved kernel.
 - [ratjson](https://github.com/ay27/ratjson) - RFC 8259 JSON parser with proved grammar, JSON Pointer, diff and C bindings.
+- [rattle-toml](https://github.com/papaonlegs/rattle-toml) - TOML 1.0 parser with typed getters, proved total and panic-free and tested against toml-test.
 
 ### Text and Unicode
 
@@ -496,6 +499,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-postgres](https://github.com/jtrefry/rattle-postgres) - PostgreSQL client over TCP.
 - [rattle-db](https://github.com/rattle-tools/rattle-db) - SQL query builder and PostgreSQL wire codec.
 - [rattle-journal](https://github.com/papaonlegs/rattle-journal) - Durable append-only journal with CRC-32C framing, torn-tail recovery and atomic snapshots.
+- [rattle-sqlite](https://github.com/papaonlegs/rattle-sqlite) - Read-only SQLite 3 file reader without SQL, proved total and panic-free on damaged files.
+- [Stele](https://github.com/larsgart/stele) - Embedded transactional key-value store with a proved B+ tree and crash-safe commit protocol.
 
 ### Graphics, UI and physics
 
@@ -510,6 +515,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 
 - [clasp](https://github.com/clasp-rt/clasp) - Zero-dependency argument parser.
 - [ratterm](https://github.com/KakiGit/ratterm) - Terminal I/O in the style of crossterm.
+- [rattle-args](https://github.com/by77er/rattle-args) - Derive-based argument parser in the style of clap, proved to accept exactly its grammar.
 
 ### Finance and blockchain
 
@@ -548,6 +554,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-files](https://github.com/malazooads-blip/rattle-files) - Linux file manager and media viewer with GTK 3 and GStreamer.
 - [termpire-rattle](https://github.com/KakiGit/termpire-rattle) - Auto-playing bullet-heaven game in the terminal.
 - [unbeatable](https://github.com/UnknownHacker1/unbeatable) - Four-in-a-row player proved at the x86 level to win every game ([play online](https://unknownhacker1.github.io/unbeatable/)).
+- [plotlet](https://github.com/smol-hu/plotlet) - Command-line tool that turns CSV tables into PNG and SVG charts, with a proved-total core.
 
 ### Developer tools
 
@@ -598,6 +605,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ratvisor](https://github.com/conol-tony/ratvisor) - Minimal UEFI hypervisor with proofs against the x86 model, booting Ubuntu under QEMU/KVM.
 - [ts-rattle](https://github.com/pingdotgg/ts-rattle) - TypeScript 7 compiler and language server ported from ts-rust, checked against it on real projects.
 - [lll](https://github.com/Robertorosmaninho/lean-like-language) - Independent Lean 4 proof-checking kernel, proved memory safe.
+- [zx-rattle](https://github.com/mark1010/zx-rattle) - 48K ZX Spectrum emulator with a browser screen, proved memory safe.
 
 ### AI and agents
 
