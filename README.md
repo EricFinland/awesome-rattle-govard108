@@ -298,6 +298,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [Maracas](https://github.com/mysticriverx/maracas) - Ports C to Rattle and gates agent changes on proofs and fuzzing against the original.
 - [rattle-migrate](https://github.com/omnet-systems/rattle-migrate) - Translates C functions or projects into the Rust dialect, with a review report and an agent skill.
 - [RattleLuau](https://github.com/Layfate/RattleLuau) - Compiles the Rust dialect to readable Luau for Roblox, skipping contracts.
+- [@proven](https://github.com/UnknownHacker1/proven-py) - Python decorator that compiles integer and list functions once they are proved to match the original.
 
 ### AI agents and skills
 
@@ -311,6 +312,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-mcp-server](https://github.com/martinshane/rattle-mcp-server) - MCP server written in Rattle that reports GitHub pull request status.
 - [rattle-lora](https://github.com/JMHenri/rattle-lora) - Rattle-100 benchmark and a LoRA fine-tune for Rattle code generation.
 - [Rattle On](https://github.com/xiaolai/rattle-on) - MCP server that proves design models and replays their cases against Python and Go code.
+- [Sistrum](https://github.com/relationalproof/sistrum) - Referee for agents porting libraries: rebuilds each step and records which functions are safe, total and proved.
 
 ## Ports and Forks
 
@@ -340,6 +342,7 @@ _The official compiler only targets x86-64 Linux, and Anthropic doesn't accept c
 - [elf-in-browser](https://github.com/mikamika06/elf-in-browser) - Runs a static x86-64 Linux executable in a browser tab.
 - [rattle-wasm (justbecauselabs)](https://github.com/justbecauselabs/rattle-wasm) - Rattle's path tracer running in the browser.
 - [rattle-wasm (RattleNative)](https://github.com/RattleNative/rattle-wasm) - WebAssembly backend and SDK built from MIR, with Cloudflare Workers examples.
+- [rattle-wasm (by77er)](https://github.com/by77er/rattle-wasm) - WebAssembly backend for whole programs, with an AnTT proof that the module keeps the verified claim.
 
 ### Community forks
 
@@ -393,6 +396,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-network](https://github.com/roflcopterpanda/rattle-network) - TCP/UDP stack for IPv4 and IPv6 with proved headers, endpoints and sockets, compared with smoltcp.
 - [quic-rattle](https://github.com/jiayaoqijia/quic-rattle) - Sans-IO QUIC version 1 and libp2p over it, proved never to panic.
 - [Fang (hvckfy)](https://github.com/hvckfy/Rattle-Fang) - Gin-inspired HTTP/1.1 framework with routing, middleware, a worker pool and WebSockets.
+- [tls-rattle](https://github.com/jiayaoqijia/tls-rattle) - TLS 1.3 client, server and QUIC handshake with certificate checks, proved never to panic.
 
 ### Serialization and formats
 
@@ -419,6 +423,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-toml](https://github.com/papaonlegs/rattle-toml) - TOML 1.0 parser with typed getters, proved total and panic-free and tested against toml-test.
 - [rattle-time](https://github.com/papaonlegs/rattle-time) - UTC dates, epoch conversion and strict RFC 3339 parsing, proved total and panic-free.
 - [fdt-rattle](https://github.com/jiayaoqijia/fdt-rattle) - Flattened device tree reader, proved to return exactly the nodes and properties in the specification.
+- [coilcsv](https://github.com/iluebbe/coilcsv) - CSV reader and writer, proved to accept exactly the grammar and read back what it wrote.
 
 ### Text and Unicode
 
@@ -462,6 +467,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-strict-der](https://github.com/borovikovd/rattle-strict-der) - Strict ASN.1 DER, ECDSA signature and Bitcoin BIP-66 encodings with AnTT proofs of canonical form.
 - [tiny-keccak-rattle](https://github.com/jiayaoqijia/tiny-keccak-rattle) - Keccak-256, SHA-3, SHAKE and KMAC from the tiny-keccak crate, proved against FIPS 202.
 - [x25519-dalek-rattle](https://github.com/jiayaoqijia/x25519-dalek-rattle) - X25519 key exchange with the x25519-dalek interface, proved against RFC 7748.
+- [rattle-pki](https://github.com/mikekelly/rattle-pki) - X.509 certificates and requests for a post-quantum ML-DSA chain, with proved encoding and path checks.
 
 ### Compression and images
 
@@ -496,6 +502,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-iter](https://github.com/telotonet/rattle-iter) - Map, filter, fold and other slice algorithms with contracts that state results as lists.
 - [rattle-ds](https://github.com/omnet-systems/rattle-ds) - Data structures and algorithms for graphs, text and ranges, proved correct and total without preconditions.
 - [hdrhistogram-rattle](https://github.com/jiayaoqijia/hdrhistogram-rattle) - High dynamic range histograms for latency percentiles, with proved buckets and quantiles.
+- [hashbrown-rattle](https://github.com/jiayaoqijia/hashbrown-rattle) - Hash map and set with the hashbrown interface, proved to behave as a mathematical map.
 
 ### Math and machine learning
 
@@ -530,6 +537,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-vulkan](https://github.com/Raikzer/rattle-vulkan) - Vulkan bindings generated from ash.
 - [OpenGL in Rattle](https://github.com/haow85/OpenGL_in_Rattle) - OpenGL bindings and examples.
 - [qtbridge-rattle](https://github.com/prnogaj/qtbridge-rattle) - Bridge for Qt Quick apps with logic in Rattle and the interface in QML.
+- [Rattle Native](https://github.com/RattleNative/rattle-native) - Framework that compiles TSX screens to native Linux desktop apps, with a proved tree diff.
 
 ### Command line
 
