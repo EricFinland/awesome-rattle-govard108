@@ -303,6 +303,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-skill](https://github.com/gizmax/rattle-skill) - Agent skill for writing and proving Rattle code.
 - [rattle-mcp-server](https://github.com/martinshane/rattle-mcp-server) - MCP server written in Rattle that reports GitHub pull request status.
 - [rattle-lora](https://github.com/JMHenri/rattle-lora) - Rattle-100 benchmark and a LoRA fine-tune for Rattle code generation.
+- [Rattle On](https://github.com/xiaolai/rattle-on) - MCP server that proves design models and replays their cases against Python and Go code.
 
 ## Ports and Forks
 
@@ -351,6 +352,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [kyodo](https://github.com/zycbobby/kyodo) - Single-threaded epoll runtime with async synchronization primitives.
 - [coil](https://github.com/chalfel/coil) - Thread-per-core executor with timers, channels and TCP.
 - [otp-rattle](https://github.com/jaher/otp-rattle) - Erlang/OTP runtime and behaviours, modelled and proved in AnTT.
+- [rattle-async (by77er)](https://github.com/by77er/rattle-async) - Work-stealing runtime with TCP, timers and cancellation, proved not to lose tasks or wakeups.
 
 ### Web and networking
 
@@ -417,6 +419,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-bpe](https://github.com/liubf21/rattle-bpe) - Byte-level BPE tokenizer with a proved encode/decode roundtrip.
 - [unicode-segmentation-rattle](https://github.com/jiayaoqijia/unicode-segmentation-rattle) - Grapheme cluster, word and sentence boundaries, proved against Unicode 18.
 - [rattle-utf8](https://github.com/maxjski/rattle-utf8) - AVX2 UTF-8 validator with AnTT proofs for the function and its assembly.
+- [html5-parser](https://github.com/olivetty/html5-parser) - HTML5 tokenizer and tree builder, proved never to abort and always to end.
 
 ### Cryptography
 
@@ -470,6 +473,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [coilroute](https://github.com/iluebbe/coilroute) - Dijkstra shortest paths with proofs that each route exists and none is cheaper.
 - [rattle-dataframe](https://github.com/alexvresearch/rattle-dataframe) - DataFrames with CSV, Arrow and Parquet I/O, lazy queries, joins and partial AnTT proofs.
 - [rattle-parallel](https://github.com/alexvresearch/rattle-parallel) - Data-parallel collections on reusable CPU workers with ordered pipelines, reductions, search, stable sorting and partial AnTT proofs.
+- [roarproof](https://github.com/jpg/roarproof) - Roaring bitmaps with proved set operations, SIMD loops and file format.
+- [BPlusTreeRattle](https://github.com/KentBeck/BPlusTreeRattle) - B+ tree map with proved lookup, insertion, removal and range iteration.
 
 ### Math and machine learning
 
@@ -498,6 +503,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattlegpu](https://github.com/WmjXiaoJun/rattlegpu) - Rewrite of wgpu with a proved WebGPU validation core.
 - [rattle-vulkan](https://github.com/Raikzer/rattle-vulkan) - Vulkan bindings generated from ash.
 - [OpenGL in Rattle](https://github.com/haow85/OpenGL_in_Rattle) - OpenGL bindings and examples.
+- [qtbridge-rattle](https://github.com/prnogaj/qtbridge-rattle) - Bridge for Qt Quick apps with logic in Rattle and the interface in QML.
 
 ### Command line
 
@@ -590,6 +596,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-python](https://github.com/kadaliao/rattle-python) - Python interpreter and compiler to native code, both proved memory safe.
 - [ratvisor](https://github.com/conol-tony/ratvisor) - Minimal UEFI hypervisor with proofs against the x86 model, booting Ubuntu under QEMU/KVM.
 - [ts-rattle](https://github.com/pingdotgg/ts-rattle) - TypeScript 7 compiler and language server ported from ts-rust, checked against it on real projects.
+- [lll](https://github.com/Robertorosmaninho/lean-like-language) - Independent Lean 4 proof-checking kernel, proved memory safe.
 
 ### AI and agents
 
@@ -641,6 +648,7 @@ _Projects that use AnTT directly: formal models, proof tools and bridges to othe
 - [btc-pq-antt](https://github.com/quantumkets385/btc-pq-antt) - Models of Bitcoin BIP-363 multi-key state binding.
 - [cargo-antt](https://github.com/GavinRay97/cargo-antt) - AnTT contracts for safe Rust, outside the Rattle toolchain.
 - [rattle-lemmas](https://github.com/BackendCat/rattle-lemmas) - Searchable index, CLI and MCP server for reusing proved AnTT helper lemmas.
+- [connect-four-proof](https://github.com/raid-teyar/connect-four-proof) - Connect Four solver with a proof that its answer for the 7×6 board is right.
 
 ## Benchmarks
 
