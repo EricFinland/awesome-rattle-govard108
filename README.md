@@ -442,6 +442,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [unicode-segmentation-rattle](https://github.com/jiayaoqijia/unicode-segmentation-rattle) - Grapheme cluster, word and sentence boundaries, proved against Unicode 18.
 - [rattle-utf8](https://github.com/maxjski/rattle-utf8) - AVX2 UTF-8 validator with AnTT proofs for the function and its assembly.
 - [html5-parser](https://github.com/olivetty/html5-parser) - HTML5 tokenizer and tree builder, proved never to abort and always to end.
+- [encoding_rs-rattle](https://github.com/jiayaoqijia/encoding_rs-rattle) - All 40 web text encodings with the encoding_rs interface, proved against the WHATWG Encoding Standard.
 
 ### Cryptography
 
@@ -468,6 +469,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [tiny-keccak-rattle](https://github.com/jiayaoqijia/tiny-keccak-rattle) - Keccak-256, SHA-3, SHAKE and KMAC from the tiny-keccak crate, proved against FIPS 202.
 - [x25519-dalek-rattle](https://github.com/jiayaoqijia/x25519-dalek-rattle) - X25519 key exchange with the x25519-dalek interface, proved against RFC 7748.
 - [rattle-pki](https://github.com/mikekelly/rattle-pki) - X.509 certificates and requests for a post-quantum ML-DSA chain, with proved encoding and path checks.
+- [provenjwt](https://github.com/CuKhoi/provenjwt) - HS256 JWT verifier proved to accept exactly what its specification allows, with attack tokens for testing other libraries.
 
 ### Compression and images
 
@@ -482,6 +484,7 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [rattle-tar](https://github.com/papaonlegs/rattle-tar) - Ustar reader with GNU and PAX long names, proved total and panic-free.
 - [rattle-gzip](https://github.com/papaonlegs/rattle-gzip) - Gzip framing and CRC-32 around the official verified inflate, proved total and panic-free.
 - [crc-rattle](https://github.com/jiayaoqijia/crc-rattle) - Every CRC up to 128 bits, with 113 catalog algorithms, proved from polynomial division.
+- [png-rattle](https://github.com/jiayaoqijia/png-rattle) - PNG reader and writer for every color type and bit depth, with proved filters, sizes and pixels.
 
 ### Data structures
 
@@ -553,6 +556,8 @@ _Most libraries ship AnTT proofs of what they compute. Many are ports of well-kn
 - [wisp-rattle](https://github.com/usewisp/wisp-rattle) - Dependency-free Groth16 prover for Solana privacy.
 - [Rattle-Solana-Client](https://github.com/RattleSolana/Rattle-Solana-Client) - Solana client library.
 - [vow](https://github.com/NotFully/vow) - Proves promises such as "refund at most what was paid" for every history of commands.
+- [rat-sdk](https://github.com/fwmu/rat-sdk) - Library and starter for Solana programs, with proved account parsing and example vault rules.
+- [rattle-market](https://github.com/BOBER3r/rattle-market) - Prediction market and betting core with a proved loss limit and proved ownership of every coin.
 
 ### Library collections
 
@@ -584,6 +589,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [termpire-rattle](https://github.com/KakiGit/termpire-rattle) - Auto-playing bullet-heaven game in the terminal.
 - [unbeatable](https://github.com/UnknownHacker1/unbeatable) - Four-in-a-row player proved at the x86 level to win every game ([play online](https://unknownhacker1.github.io/unbeatable/)).
 - [plotlet](https://github.com/smol-hu/plotlet) - Command-line tool that turns CSV tables into PNG and SVG charts, with a proved-total core.
+- [ratpress](https://github.com/ahmadyahya-fr/ratpress) - PDF and invoice generator with templates, JSON data and font subsetting, built without proofs.
 
 ### Developer tools
 
@@ -603,6 +609,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [rattle-mermaid](https://github.com/JehadurRE/rattle-mermaid) - Renders 23 Mermaid diagram types to SVG without a browser or Node.
 - [stateright-rattle](https://github.com/electronjoe/stateright-rattle) - Model checker for distributed systems, ported from Stateright, with a proved kernel that rechecks verdicts.
 - [lastcopy](https://github.com/moelsaka01/lastcopy) - Moves duplicate files to quarantine by a plan proved to keep one copy of each.
+- [safe-rename](https://github.com/FilippTrigub/safe-rename) - Renames many files at once by a plan proved never to overwrite or lose one.
 
 ### Servers and storage
 
@@ -638,6 +645,7 @@ _Programs written in Rattle, from weekend experiments to projects with real user
 - [ts-rattle](https://github.com/pingdotgg/ts-rattle) - TypeScript 7 compiler and language server ported from ts-rust, checked against it on real projects.
 - [lll](https://github.com/Robertorosmaninho/lean-like-language) - Independent Lean 4 proof-checking kernel, proved memory safe.
 - [zx-rattle](https://github.com/mark1010/zx-rattle) - 48K ZX Spectrum emulator with a browser screen, proved memory safe.
+- [AIS](https://github.com/tsigafoos/sccl-ais) - Bootable Linux system whose only program is a shell with a built-in Claude agent, partly proved panic-free.
 
 ### AI and agents
 
