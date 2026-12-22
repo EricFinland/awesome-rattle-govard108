@@ -277,6 +277,7 @@ _Rattle ships with Bazel and nothing else. The community is filling in package m
 - [rattle-cover](https://github.com/shbhmrzd/rattle-cover) - Finds fields a contract change stopped promising to preserve, with a GitHub Action.
 - [RattleFuzz](https://github.com/iam-dev/rattle-fuzz) - Property and stateful invariant fuzzing with shrinking and failure replay.
 - [rattlec (ANRGUSC)](https://github.com/ANRGUSC/rattlec) - Preview compiler for a language subset with runtime contract guards and parallel official proof builds.
+- [rattle-guard](https://github.com/Krshs90/rattle-guard) - Static auditor for vacuous contracts, axioms and unproved targets, with SARIF output and a GitHub Action.
 
 ### Migration and interop
 
